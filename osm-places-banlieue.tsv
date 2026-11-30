@@ -146,7 +146,6 @@ node	2939342985	48.8197316	2.3066939	bar	Le Royal Malakoff
 node	2939342987	48.8201164	2.3084775	cafe	Pizza Caserta								
 node	2984480810	48.8212079	2.3118008	bar	Le Voltaire			no					
 node	3018102668	48.8227808	2.3077092	fast_food	The box burger	burger							
-node	3018279369	48.8220740	2.3065250	restaurant	Chez Martine	crepe							
 node	3018371234	48.8231685	2.3073744	bar	Le Gambetta								
 node	3023091397	48.8222611	2.3054756	restaurant	Ozaka	japanese							
 node	3023129937	48.8228834	2.3049442	bar	Le Fleuri		Sa 08:00-20:00; Su 08:00-15:00; Mo-Fr 06:30-20:00						
@@ -174,7 +173,7 @@ node	3348582574	48.8131857	2.3161620	restaurant	La Maison des nouilles	chinese	"
 node	3369049918	48.8108840	2.3150224	fast_food	151st street pizza	pizza						151	Avenue de la République
 node	3696979876	48.8141313	2.2953836	pub	Le Bistro			no					
 node	3730882807	48.8161488	2.2901507	restaurant	La Taverne			yes	15	Rue Hoche	Malakoff		
-node	3824764679	48.8138137	2.2861012	restaurant	Sayori Sushi	japanese	"Mo-Sa 11:00-16:00, Mo-Su 18:00-22:30"						
+node	3824764679	48.8138137	2.2861012	restaurant	Sayori Sushi	japanese	"Mo-Sa 11:00-16:00, Mo-Su 18:00-22:30"			Rue Jules Guesde			
 node	3900184012	48.8139866	2.2773440	restaurant	Maharaja								
 node	3901511587	48.8139784	2.2783666	pub	Tabac du Clos			yes					
 node	3936171319	48.8115570	2.2807878	restaurant	Maison de la Pizza	pizza	"Tu-Sa 11:30-14:30,18:00-22:00"						
@@ -201,6 +200,7 @@ node	5931832899	48.8139587	2.3200466	fast_food	O'112			no
 node	5968503844	48.8195316	2.3233712	restaurant	Kantina	mediterranean	Mo-Fr 09:30-15:00		36	Avenue Henri Ginoux	Montrouge	38	Avenue Henri Ginoux
 node	6126987685	48.8214653	2.3022437	bar	L'herbe rouge			yes	6	Place du 11 Novembre 1918	Malakoff		
 node	6203339886	48.8133597	2.3256561	bar	The Backstage		Th-Sa 17:30-24:00	yes			Montrouge		
+node	6241221636	48.8181344	2.3187173	fast_food	Bo Bun Viet	vietnamese							
 node	6270940187	48.8192816	2.3106044	restaurant	To & Cie	vietnamese	"Mo-Th 12:30-15:00; Fr 12:30-15:00, 18:00-22:00"	yes					
 node	6347747851	48.8151072	2.3173239	restaurant	Fromages et cetera		"Tu-We 12:00-14:00, Th-Sa 12:00-14:00,19:00-22:00"	no				94	Avenue de la République
 node	6348068921	48.8189946	2.3236646	fast_food	Big Fernand	burger	12:00-22:30	no	1	Rue Théophile Gautier	Montrouge	1	Rue Théophile Gautier
