@@ -141,7 +141,7 @@ node	282468472	48.8652231	2.3505935	bar	La Cordonnerie		Mo-Su 08:00-02:00	yes	28
 node	282490354	48.8761363	2.3377084	bar	Le Syphax			yes				26	Rue De Châteaudun
 node	282763288	48.8488333	2.3253506	restaurant	Le Nemrod								
 node	283347802	48.8647212	2.3469127	restaurant	La Grille Montorgueil			yes	50	Rue Montorgueil	Paris		
-node	283348172	48.8694249	2.3549371	restaurant	Louisette		Mo-Su 08:30-02:00	yes				8	Boulevard Saint-Denis
+node	283348172	48.8694249	2.3549371	restaurant	Louisette	french	Mo-Su 08:30-02:00	yes				8	Boulevard Saint-Denis
 node	283348230	48.8693462	2.3552659	restaurant	Gaston & Marlo	french		yes				4	Boulevard Saint-Denis
 node	286646627	48.8461619	2.3781320	restaurant	L’Arrosoir		Mo-Su 08:00-01:00	no				75	Avenue Daumesnil
 node	286696657	48.8657876	2.3453001	restaurant	Mama Nissa	algerian;mediterranean	Mo-Sa 12:00-22:30; Mo-We 16:00-18:00 closed	no				14	Rue Mandar
@@ -177,7 +177,7 @@ node	301758053	48.8239359	2.2729507	cafe	Les Colonnes		Mo-Su 08:00-24:00	no			Is
 node	302245461	48.8884858	2.3790155	bar	Le Belushi's Bar Canal			no				159	Rue De Crimée
 node	304964735	48.8477383	2.3484392	restaurant	Sweet KT	japanese	"18:00-22:45, Mo-Sa 11:00-15:30"		42	Rue de la Montagne Sainte-Geneviève	Paris		
 node	304964873	48.8415202	2.3510694	bar	La Cave à vin		18:30-24:00						
-node	304964997	48.8719076	2.3570656	restaurant	La P'tite Louise		Mo-Fr 07:30-01:00; Sa 09:00-01:00; Su 09:00-21:00	yes				65	Rue du Faubourg Saint-Martin
+node	304964997	48.8719076	2.3570656	restaurant	La Petite Louise		Mo-Fr 07:30-01:00; Sa 09:00-01:00; Su 09:00-21:00	yes				65	Rue du Faubourg Saint-Martin
 node	304965514	48.8288139	2.3506397	restaurant	Chez Gladines	french	"Mo-Fr 12:00-15:00, 19:00-23:45; Sa, Su 12:00-16:00, 19:00-23:45"	no	30	Rue des Cinq Diamants			
 node	305903405	48.8851269	2.3251650	bar	Lush		"Mo-Th 00:00-02:00, 17:00-23:59; Fr-Su 00:00-02:00, 10:00-23:59"	no				16	Rue Des Dames
 node	305903407	48.8881228	2.3212456	restaurant	Giulia	mediterranean		yes					
@@ -581,16 +581,16 @@ node	582743160	48.8567473	2.3041925	restaurant	OKA sushi	japanese; sushi	"Mo-Fr,
 node	582743234	48.8562200	2.3044115	restaurant	Bagelstein	bagel	Mo-Sa 09:00-20:30; Su 10:00-18:00	yes	44	Avenue Bosquet			
 node	582743808	48.8560475	2.3045247	restaurant	Le Bosquet	french							
 node	582745395	48.8555290	2.3047711	restaurant	La Fontaine de Jade	chinese			54	Avenue Bosquet			
-node	582745476	48.8555818	2.3053301	restaurant	Ricci Family	italian							
+node	582745476	48.8555818	2.3053301	restaurant	Ricci	italian	"Mo-Su 12:00-14:30, 19:30-22:30"						
 node	582746799	48.8549627	2.3050611	bar	Le Gatsby				64	Avenue Bosquet	Paris	64	Avenue Bosquet
 node	582747740	48.8547805	2.3051304	restaurant	Le 7 ème Vin	french		yes					
 node	582747931	48.8549635	2.3056659	restaurant	Milagro		"Tu-Fr 12:00-14:30,19:00-22:00; Sa 19:00-22:00"						
-node	582748051	48.8547343	2.3058060	cafe	La Terrasse			yes					
+node	582748051	48.8547343	2.3058060	restaurant	La Terrasse	french	Mo-Su 07:30-01:30	yes					
 node	582748201	48.8544587	2.3062260	cafe	Le Tourville			yes					
 node	582748454	48.8546375	2.3064864	restaurant	La Commanderie			yes					
 node	582915006	48.8449888	2.2576271	fast_food	Le Repère Gourmand	sandwich							
 node	582931079	48.8487827	2.3484052	restaurant	L'Annexe		Mo-Sa 07:00-23:00; Su 08:00-23:00	yes	22	Rue des Écoles	Paris		
-node	582931082	48.8488102	2.3472712	restaurant	La Petite Périgourdine		Mo-Su 07:00-23:00	yes	39	Rue des Écoles	Paris		
+node	582931082	48.8488102	2.3472712	restaurant	La Petite Périgourdine		Mo-Su 07:00-23:00	yes	39	Rue des Écoles	Paris	39	Rue des Écoles
 node	582932088	48.8452626	2.3426036	restaurant	Le Coup de Torchon		"Mo-Sa 12:00-14:00, 19:00-22:00"	no	187	Rue Saint-Jacques			
 node	583517929	48.8451686	2.3207087	restaurant	La Marquise					Boulevard du Montparnasse			
 node	586381131	48.8759394	2.3585316	restaurant	Café de L'Est		"Mo-Sa 07:00-23:00; Su,PH 08:00-23:00"	yes				7	Rue du 8 Mai 1945
@@ -1392,7 +1392,7 @@ node	913577832	48.8314453	2.3762846	restaurant	L'Avenue	pizza	Mo-Fr 07:00-02:00;
 node	913577849	48.8310681	2.3765997	fast_food	Exki	healthy;sandwich;salad;pie	Mo-Sa 07:45-20:00; Su 11:00-18:00	yes	118	Avenue de France	Paris		
 node	913577862	48.8321011	2.3755838	restaurant	La Brigade		"Su-Th 11:30-22:30, Fr-Sa 11:30-23:00"		128	Avenue de France			
 node	913722029	48.8511260	2.3460443	restaurant	Mexi & Co	mexican			10	Rue Dante	Paris		
-node	913935932	48.8565305	2.3029310	restaurant	Le Royal	french	Mo-Sa 11:00-01:00		212	Rue de Grenelle			
+node	913935932	48.8565210	2.3029310	restaurant	Le Royal	french	Mo-Sa 11:00-01:00		212	Rue de Grenelle			
 node	914052815	48.8562753	2.3170116	restaurant	Auguste		"Mo-Fr 12:00-14:00,19:30-22:00"		54	Rue de Bourgogne			
 node	914748066	48.8877923	2.3347096	restaurant	Chantoiseau	fine_dining	"Tu-Fr 12:00-13:30, 19:00-21:30; Mo 19:00-21:30"	terrace	63	Rue Lepic			
 node	914789303	48.8839633	2.3467162	fast_food	McDonald's	burger	"Su-Th 09:00-23:00, Fr,Sa 09:00-24:00"		2	Rue d'Orsel	Paris		
@@ -1427,16 +1427,16 @@ node	928560031	48.8678330	2.2903912	restaurant	Le Corner			yes
 node	929098076	48.8387472	2.3311175	restaurant	Le Duc	fish			243	Boulevard Raspail			
 node	929139696	48.8396112	2.3301482	restaurant	Maison Edgar	french		yes					
 node	929175910	48.8490299	2.3701351	restaurant	Au Cochon Volant								
-node	929366729	48.8658567	2.2895816	cafe	Pub Kléber			yes					
+node	929366729	48.8658567	2.2895816	cafe	Pub Kléber		08:00-02:00	yes					
 node	929372126	48.8670044	2.2897764	restaurant	Le Kléber		Mo-Fr 07:00-00:00; Sa-Su 08:00-00:00	yes	80	Avenue Kléber	Paris		
-node	929536184	48.8634497	2.2880782	cafe	L’Ancien Trocadéro			no					
-node	929536321	48.8635250	2.2879692	cafe	Le Coq			yes					
-node	929536356	48.8649301	2.2889961	cafe	Le Coucoo			yes					
+node	929536184	48.8634499	2.2880387	cafe	Le Wilson								
+node	929536321	48.8635167	2.2879428	restaurant	Le Coq	french;pizza		yes					
+node	929536356	48.8649301	2.2889961	cafe	Le Coucoo								
 node	930238710	48.8249480	2.3573521	bar	Le Globe Café		"Mo-Su 00:00-02:00, 07:00-23:59"	yes				104	Avenue D'italie
 node	931570181	48.8197894	2.3429927	fast_food	Grill Instanbul	burger;kebab;pizza		yes					
 node	932276881	48.8637238	2.2872368	restaurant	Carette		Mo-Su 07:30-24:00	yes				4	Place du Trocadéro et du 11 Novembre 1918
 node	932277107	48.8637150	2.2873701	cafe	Café Kléber	french	Mo-Su 07:00-26:00	yes	4	Place du Trocadéro et du 11 Novembre 1918			
-node	932277394	48.8637222	2.2870818	cafe	Le Malakoff			no					
+node	932277394	48.8637222	2.2870818	restaurant	Le Malakoff			no					
 node	932282751	48.8636287	2.2866270	restaurant	Café du Trocadéro		Mo-Su 09:00-02:00	yes				8	Place du Trocadéro et du 11 Novembre 1918
 node	932339882	48.8651941	2.2867285	cafe	Le Poincaré		Mo-Su 07:00-24:00	yes	22	Avenue Raymond Poincaré			
 node	932347445	48.8671109	2.2875572	restaurant	Marzo 16ème	pizza			84	Rue Lauriston	Paris		
@@ -1502,7 +1502,7 @@ node	947307456	48.8944814	2.2670121	restaurant	Le Nouveau Paris		Mo-Fr 06:30-20:
 node	947307533	48.8872441	2.2633059	restaurant	Chez Papinou								
 node	947307560	48.8951303	2.2657624	restaurant	Sushi de la Jatte	japanese	"Mo-Fr 11:30-14:30,18:30-22:30; Su 18:30-22:30; Sa off"						
 node	947307599	48.8845625	2.2599301	fast_food	Little Italy	sandwich							
-node	947307604	48.8843372	2.2605783	fast_food	La cantine								
+node	947307604	48.8843372	2.2605783	fast_food	La cantine Monoprix								
 node	947974290	48.8699640	2.3303180	restaurant	Public House	brasserie	08:00-02:00	no	21	Rue Daunou	Paris		
 node	948569691	48.8637574	2.2772598	restaurant	Le Petit l'Or		"Mo-Fr 07:00-24:00, Sa 08:00-24:00, Su 09:00-24:00"	yes					
 node	948769729	48.8644490	2.2825423	cafe	Les Sablons		Mo-Sa 07:00-20:00					30	Rue Greuze
@@ -1521,7 +1521,7 @@ node	953075520	48.8705451	2.3238330	restaurant	Café Prunier		Mo-Sa 10:00-19:00
 node	953075524	48.8706016	2.3238683	restaurant	Caviar Kaspia		Mo-Sa 10:00-01:00		17	Place de la Madeleine			
 node	955173221	48.8629425	2.2762807	restaurant	Le Chalet		Mo-Fr 06:00-00:00; Sa 07:00-00:00; Su 08:00-00:00	yes	63	Rue de la Pompe	Paris		
 node	955190225	48.8632435	2.2744521	restaurant	Tang			no					
-node	957291716	48.8592036	2.2768045	cafe	Joe & The Juice	coffee_shop							
+node	957291716	48.8592036	2.2768045	cafe	Joe & The Juice	coffee_shop	Mo-Su 08:00-20:00						
 node	957321716	48.8595393	2.2787437	restaurant	Maison Doumer								
 node	957779020	48.9003632	2.2610029	restaurant	Hayaci	japanese	"Mo-Fr 11:30-14:30,18:30-22:30; Sa,Su 18:30-22:30"	no	60				
 node	960092604	48.8966994	2.2379268	cafe	Starbucks	coffee_shop	Mo-Fr 07:30-19:00; Sa-Su 08:30-19:00	yes					
@@ -1615,15 +1615,15 @@ node	987919341	48.8350167	2.2369721	bar	Sanana				130
 node	987919342	48.8323965	2.2378748	fast_food	Ok Poké	hawaiian							
 node	987919343	48.8339250	2.2375552	restaurant	La Peonia	italian	"Mo 12:00-14:30; Tu-Fr 12:00-14:30, 19:00-22:30; Sa 19:00-22:30"		153	Rue de Billancourt			
 node	988277537	48.8827471	2.2657128	restaurant	Le Passage			yes				147	Avenue Charles de Gaulle
-node	988277554	48.8837479	2.2626102	restaurant	Le Village à Neuilly			yes					
-node	988277559	48.8836586	2.2628448	fast_food	Smooza	pizza							
-node	988277611	48.8843165	2.2608294	cafe	Le Madrilène								
+node	988277554	48.8837093	2.2626140	restaurant	Le Village à Neuilly			yes					
+node	988277559	48.8836251	2.2628089	fast_food	Smooza	pizza							
+node	988277611	48.8842886	2.2608086	cafe	Le Madrilène								
 node	988277615	48.8828301	2.2653180	restaurant	Osaka	salad							
 node	988277627	48.8828483	2.2676456	fast_food	Pret A Manger	sandwich	Mo-Fr 07:30-17:00; Sa-Su 09:00-17:00						
 node	988277648	48.8827724	2.2655624	restaurant	Noūm	salad							
 node	988277711	48.8827922	2.2654137	restaurant	Elle&Dee's	salad							
 node	988277743	48.8822336	2.2694935	fast_food	Pomme de Pain	sandwich							
-node	988277786	48.8836852	2.2628032	fast_food	Délices de Neuilly	kebab							
+node	988277786	48.8836669	2.2627906	fast_food	Délices de Neuilly	kebab							
 node	988948075	48.8910049	2.4010083	bar	Bar de l'Espoir				43	Avenue Jean Lolive	Pantin		
 node	989039373	48.8510948	2.2675935	restaurant	Le Polo	burger	Mo-Fr 08:00-00:00; Sa-Su 09:00-00:00		109	Avenue Mozart	Paris		
 node	989286977	48.8485735	2.2607316	restaurant	Le Beaujolais d'Auteuil		Mo-Fr 08:30-00:00; Sa-Su 09:30-00:00	yes	99	Boulevard de Montmorency	Paris		
@@ -1879,7 +1879,7 @@ node	1113738981	48.8427362	2.3122657	cafe	Au Métro		Mo-Fr 07:00-23:00; Sa 07:00
 node	1113738992	48.8414958	2.3132699	restaurant	Délices d'Asie	asian	Mo-Sa 10:30-22:00						
 node	1113738997	48.8429440	2.3130453	restaurant	Le Pasteur			yes	85	Boulevard Pasteur	Paris	183	Rue de Vaugirard
 node	1113739028	48.8425813	2.3133329	restaurant	Le 41 Pasteur	french;bistro	"Tu-Su 12:00-14:00,19:00-22:00"	no	41	Boulevard Pasteur	Paris		
-node	1113739044	48.8420308	2.3127675	restaurant	Mille Grazie	italian;pizza	Tu-Su 10:00-23:00	yes	36	Boulevard Pasteur			
+node	1113739044	48.8420308	2.3127675	restaurant	Luisetta	italian;pizza	Tu-Su 10:00-23:00	yes	36	Boulevard Pasteur			
 node	1114194416	48.8712198	2.3210983	cafe	Bartoque			yes					
 node	1114763101	48.8848640	2.3793765	cafe	La Terrasse		"Mo-Sa 06:00-24:00, Su 07:00-24:00"	yes	41	Avenue de Laumière	Paris		
 node	1114763120	48.8850876	2.3797048	cafe	Bistrot Lumière								
@@ -1955,7 +1955,7 @@ node	1179818788	48.8562829	2.3019390	restaurant	Pâtisserie Eiffel
 node	1179938579	48.8661218	2.3536582	restaurant	Mabrouk			yes	64	Rue Réaumur			
 node	1180890482	48.8199714	2.2579159	fast_food	O'Tacos	french_tacos	Su-Th 11:00-23:00; Fr 11:00-01:00; Sa 11:00-00:00		99	Avenue de Verdun			
 node	1181374937	48.8841171	2.3650610	restaurant	Istanbul Grill	turkish						171	Boulevard de la Villette
-node	1181634263	48.8569034	2.3035708	fast_food	L'Artisan du Burger	burger	Mo-Su 11:00-23:00	no					
+node	1181634263	48.8569034	2.3035708	fast_food	L'Artisan du Burger	burger	closed	no					
 node	1181634390	48.8594728	2.2984524	restaurant	20 Eiffel				20				
 node	1183500950	48.8554450	2.3054013	cafe	Kozy Bosquet	breakfast;french	Mo-Sa 08:00-20:00; Su 09:00-19:00		79	Avenue Bosquet			
 node	1186043364	48.8464241	2.2954995	restaurant	Le Café du Commerce	french	11:30-23:00	no	51	Rue du Commerce	Paris	51	Rue du Commerce
@@ -2409,7 +2409,7 @@ node	1466724635	48.8731549	2.3809371	restaurant	Lao Siam	thai;lao	"We-Mo 19:00-2
 node	1468378337	48.8500824	2.3837411	fast_food	Le Nilu's	kebab			192	Rue du Faubourg Saint-Antoine	Paris		
 node	1468378339	48.8519316	2.3992231	restaurant	Taster			no					
 node	1473027347	48.8324143	2.2390416	restaurant	Le Soleil Levant	japanese	"Mo-Fr 12:00-14:30, Mo-Su 19:00-22:00"						
-node	1473397603	48.8566013	2.3030438	restaurant	Café Caillou		"Mo-Fr 07:30-23:00; Sa, Su 10:00-23:00"		210	Rue de Grenelle	Paris		
+node	1473397603	48.8565929	2.3030579	restaurant	Café Caillou		"Mo-Fr 07:30-23:00; Sa, Su 10:00-23:00"		210	Rue de Grenelle	Paris		
 node	1474889038	48.8447779	2.3187043	restaurant	L'Arbre de Sel	korean	"Mo-Sa 12:00-15:00,19:00-23:00"					138	Rue de Vaugirard
 node	1474889043	48.8447415	2.3185708	restaurant	Ban Sue	thai	"Mo-Sa 12:00-14:30,19:00-22:30"					140	Rue de Vaugirard
 node	1476820593	48.8376916	2.3077038	cafe	Dis Vin Gaulois								
@@ -2580,7 +2580,7 @@ node	1528685379	48.8538548	2.3436878	restaurant	Le Paradis du fruit	brunch;salad
 node	1528700502	48.8526713	2.3534634	restaurant	Le Flore en l’Isle		Mo-Su 08:00-01:00		42	Quai d'Orléans	Paris		
 node	1528701852	48.8530404	2.3534219	restaurant	La Brasserie de l’Isle Saint-Louis								
 node	1528702647	48.8529282	2.3536887	cafe	Le Saint-Régis	breakfast;french	Mo-Su 07:30-02:00	yes	6	Rue Jean du Bellay	Paris		
-node	1528705381	48.8546531	2.3547893	cafe	Café Louis Philippe			yes					
+node	1528705381	48.8546531	2.3547893	cafe	Café Louis Philippe			yes	66	Quai de l'Hôtel de Ville			
 node	1528726436	48.8523717	2.3671222	restaurant	L’Hirondelle			yes					
 node	1528967397	48.8979806	2.2408931	restaurant	A la Bonne Adresse	french							
 node	1528972863	48.8980639	2.2411239	fast_food	Arda Kebab	kebab							
@@ -3015,7 +3015,7 @@ node	1788371222	48.8538287	2.4697120	restaurant	Pizza Hut	pizza	"Mo 11:30-14:45,
 node	1788395684	48.8536891	2.4694971	fast_food	Restaurant Istanbul	kebab							
 node	1788397850	48.8535620	2.4697010	cafe	Le Progrès								
 node	1789300011	48.8763005	2.3352445	fast_food	Label Ferme				40	Rue de Châteaudun	Paris		
-node	1789894287	48.8660273	2.3666948	cafe	Le Petit Centre								
+node	1789894287	48.8660288	2.3666804	cafe	Le Petit Centre								
 node	1789895626	48.8661307	2.3671196	restaurant	Casa Vina	italian;french							
 node	1789944746	48.8668493	2.3739013	bar	Les Petites Flèches	tapas	Mo 18:00-00:00; Tu-We 18:00-01:00; Th-Fr 18:00-02:00; Sa 15:30-02:00; Su 15:30-23:00		49	Rue Jean-Pierre Timbaud			
 node	1789946258	48.8668127	2.3744164	bar	L'Alimentation générale		We-Th 19:00-02:00; Fr-Sa 19:00-05:00		64	Rue Jean-Pierre Timbaud	Paris		
@@ -3128,7 +3128,7 @@ node	1824509190	48.8743346	2.3323904	fast_food	Traiteur Paris Gourmand	chinese
 node	1824509204	48.8742439	2.3332327	restaurant		chinese							
 node	1824509206	48.8742300	2.3335755	restaurant	Yichiban	japanese							
 node	1824509207	48.8742269	2.3336382	restaurant	Mme Canard Noir	chinese	Mo-Sa 11:30-20:00						
-node	1824826034	48.8728885	2.3451791	restaurant	Saveurs et Coïncedences	french		yes					
+node	1824826034	48.8728885	2.3451791	restaurant	Buono Salumeria Sonora	italian;sandwich	"Tu-Th 11:30-14:30, 18:00-22:30; Fr 11:30-14:30, 18:00-23:30; Sa 17:00-23:30"	yes	6	Rue de Trévise			
 node	1825232922	48.8906853	2.2917439	restaurant	Shogun Shusi	japanese			41	Rue Jean Jaurès			
 node	1825785903	48.8334272	2.3538550	fast_food	Subway	sandwich	Mo-Tu 10:00-24:00; We-Fr 10:00-02:00; Sa-Su 10:00-24:00	yes					
 node	1826085661	48.8357303	2.3522659	restaurant	Dame Augustine		"Tu-Sa 12:00-14:00,19:00-22:00"	yes				32	Avenue des Gobelins
@@ -3417,22 +3417,21 @@ node	1986782626	48.8618029	2.3518340	fast_food	C'Roll Sushi	sushi		yes			Paris
 node	1986782629	48.8618146	2.3505668	cafe	Le Marigny		Mo-Fr 08:00-21:00; Sa 11:00-21:00	sidewalk					
 node	1986782651	48.8618218	2.3512430	fast_food	Crêperie de Paris			no					
 node	1986819781	48.8552062	2.2718633	fast_food	Cosy	sandwich	Mo-Th 07:30-18:15; Fr 08:00-18:15		74	Rue du Ranelagh	Paris		
-node	1987166777	48.8656555	2.2894172	restaurant	Chez Zhong	chinese	Mo-Su 12:00-23:00	no				69	Avenue Kléber
+node	1987166777	48.8656418	2.2894707	restaurant	Chez Zhong	chinese	Mo-Su 12:00-23:00	no				69	Avenue Kléber
 node	1987166779	48.8686202	2.2917008	fast_food	La Famille								
 node	1987166821	48.8711967	2.2928953	cafe	L'Etoile Vénitienne			yes					
 node	1987166827	48.8676957	2.2903540	cafe	Le Corona Impérial			yes					
 node	1987166830	48.8674107	2.2901476	cafe	Le Rallye Étoile								
 node	1987166832	48.8683199	2.2913712	cafe	Chez Cezanne			yes					
-node	1987166833	48.8655729	2.2888144	fast_food	We Are Juice			yes					
-node	1987166834	48.8652925	2.2891532	restaurant	Mandarin de Ming	chinese		no					
-node	1987166835	48.8654023	2.2892331	fast_food	Manjé & Co			yes					
-node	1987166842	48.8659106	2.2896026	fast_food	Eatz			yes					
+node	1987166833	48.8655762	2.2887780	cafe	Camellia		08:30-18:00						
+node	1987166834	48.8652883	2.2891794	restaurant	Mandarin de Ming	chinese		no					
+node	1987166835	48.8653933	2.2892521	cafe	Brunette	crepe;ice_cream							
+node	1987166842	48.8658917	2.2896515	fast_food	Eatz	kebab;sandwich;burger		yes					
 node	1987166845	48.8666727	2.2896122	fast_food	Pomme de Pain	sandwich		yes					
 node	1987166855	48.8687708	2.2911330	cafe	merci Jérôme !			no					
-node	1987166858	48.8657015	2.2894505	fast_food	Speed Rabbit Pizza	pizza	"Mo-Su 11:00-14:30, 18:00-23:00"	yes				69	Avenue De Kléber
 node	1987166986	48.8650692	2.2881840	fast_food	Nemesis	kebab							
 node	1987166989	48.8651157	2.2892141	cafe	La Table du Boulanger	french	"Mo-Fr,Su 07:00-15:00"	yes	40	Rue de Longchamp			
-node	1987167004	48.8654719	2.2892837	restaurant	La Brasserie Italienne	italian		no					
+node	1987167004	48.8654682	2.2892960	restaurant	La Brasserie Italienne	italian	12:00-24:00	no					
 node	1987459568	48.8595904	2.4050515	restaurant	Ploc				17	Rue Saint-Blaise			
 node	1987459585	48.8594938	2.4051634	restaurant	Sadarnac	french			19	Rue Saint-Blaise			
 node	1988202693	48.8964614	2.2352784	fast_food	Grill Dehliz	kebab							
@@ -3452,10 +3451,10 @@ node	1999941520	48.8353820	2.2887160	fast_food	Pizza Eva	pizza
 node	2000813093	48.8882305	2.3742208	bar	Bar du Métro			yes					
 node	2001258717	48.8776378	2.3267921	fast_food	Pacha Kebab	kebab		no	21	Rue d'Amsterdam			
 node	2003145799	48.8598245	2.3479142	restaurant	Café Arena			yes					
-node	2003145801	48.8593582	2.3479631	restaurant	Café Oz			yes	18	Rue Saint-Denis			
+node	2003145801	48.8593582	2.3479631	bar	Café Oz			yes	18	Rue Saint-Denis			
 node	2003145803	48.8601254	2.3481461	restaurant	Jip's	afro-cuban;tapas		yes					
 node	2003145813	48.8600177	2.3485895	restaurant	Ti Amo			yes					
-node	2003145815	48.8600373	2.3482937	bar	Wafu Bar	latin_american		yes	30	Rue Saint-Denis		30	Rue Saint-Denis
+node	2003145815	48.8600642	2.3483014	bar	Wafu Bar	latin_american		yes	30	Rue Saint-Denis		30	Rue Saint-Denis
 node	2003145817	48.8610885	2.3541538	restaurant	Hanoï Street	vietnamese			26	Rue Rambuteau			
 node	2003145818	48.8630589	2.3546937	cafe	Le Brelan			yes					
 node	2003145819	48.8606102	2.3549189	cafe	Le Oken								
@@ -3489,7 +3488,7 @@ node	2012707485	48.8356887	2.3226337	bar	Ton Air De Brest		Mo-Sa 18:00-02:00	no	
 node	2012709624	48.8355753	2.3240154	restaurant	Pizzamore	italian	"Mo-Su 12:00-14:30,19:00-23:00"	yes					
 node	2012716210	48.8364355	2.3230794	restaurant	Vin & Marée	seafood	"Mo-Th 12:00-14:00,19:00-22:00; Fr,Sa 12:00-14:00,19:00-22:30; Su 12:00-14:00,19:00-22:00"	yes					
 node	2013424467	48.8365107	2.3920151	cafe	Le Narval		Mo off; Tu-Su 07:00-20:00						
-node	2013424477	48.8363619	2.3920857	restaurant	Chez NiruS	french	Mo - Thu 10:00AM - 00:00 Fri - Sat 10:00AM - 01:00	yes	251	Rue de Charenton	Paris		
+node	2013424477	48.8363619	2.3920857	restaurant	Chez NiruS	french	"Mo - Th 10:00-00:00,Fr - Sa 10:00- 01:00"	yes	251	Rue de Charenton	Paris		
 node	2013424499	48.8363799	2.3920967	restaurant	Le Cidre d’Or	crepe	"Mo-Sa 11:30-15:00,19:00-23:00; Su 19:00-23:00"						
 node	2013424503	48.8222169	2.4200264	cafe	Le Chalet		Mo-Su 12:00-23:00						
 node	2013424509	48.8363399	2.3921283	fast_food	Beytna	lebanese							
@@ -4177,11 +4176,11 @@ node	2333397314	48.8901565	2.3589941	fast_food	Subway	sandwich	Mo-Fr 10:30-22:00
 node	2333397315	48.8901495	2.3592264	restaurant	Sushi Ciel	japanese							
 node	2334245995	48.8346779	2.3969086	cafe	Le Rallye		Mo-Fr 07:15-20:00; Sa 08:15-20:00; Su 08:15-13:30	yes					
 node	2334285997	48.8352730	2.3987266	restaurant	Jungle Wok								
-node	2334286001	48.8358656	2.3983311	restaurant	Les Zygomates	french	"Tu-Sa 12:00-14:00, We-Sa 19:30-22:00; Su,Mo off"		7	Rue de Capri			
+node	2334286001	48.8358685	2.3983256	restaurant	Les Zygomates	french	"Tu-Sa 12:00-14:00,19:30-22:00; Su,Mo off"					7	Rue de Capri
 node	2334286022	48.8347080	2.3971806	fast_food	Speed Pizza	pizza	"Mo-Th 11:00-14:30,18:00-23:00; Fr-Su 18:00-23:00"						
 node	2334286039	48.8350029	2.3991180	cafe	Resto Chez Roky	portuguese							
 node	2334291864	48.8747013	2.3307416	restaurant	Nai Nai								
-node	2334291868	48.8738516	2.3311552	cafe	Café de l'Opéra			yes	9	Rue de Mogador			
+node	2334291868	48.8738516	2.3311552	cafe	Café de l'Opéra			sidewalk	9	Rue de Mogador			
 node	2334291887	48.8746180	2.3297594	fast_food	Subway	sandwich	Mo-Su 09:00-02:00						
 node	2335048666	48.8745933	2.3307016	restaurant	Mota								
 node	2335048671	48.8746936	2.3309709	fast_food	Pho 9								
@@ -4257,7 +4256,7 @@ node	2373739985	48.8466133	2.2798503	restaurant	Les 4 Saisons	korean	"Mo-Sa 12:0
 node	2374813500	48.8525892	2.3431247	bar	Gentleman Pub								
 node	2375009703	48.8784205	2.4222948	bar	Les Épinettes			no					
 node	2375148543	48.8855875	2.3531342	pub	La Goutte Rouge								
-node	2376353418	48.8958994	2.3832390	cafe	Paris Villette Café	coffee_shop	"Mo-Su,PH 07:00-02:00"	yes	17	Avenue Corentin Cariou		17	Avenue Corentin Cariou
+node	2376353418	48.8958994	2.3832390	cafe	Paris Villette Café	coffee_shop	"Mo-Su,PH 07:00-02:00"	yes	17	Avenue Corentin Cariou	Paris	17	Avenue Corentin Cariou
 node	2377841960	48.8296723	2.3748324	fast_food	Croq de Bibliothèque			yes	15	Rue de Tolbiac	Paris		
 node	2377890493	48.8946950	2.3193622	restaurant	Konvives	french	"Mo-Fr 12:00-14:00,19:00-23:00"		86	Rue de la Jonquière	Paris		
 node	2378135220	48.8599478	2.3246517	cafe	Les Deux Musées			yes	79	Rue de Lille			
@@ -4340,7 +4339,7 @@ node	2402805078	48.8893619	2.2472795	restaurant	Baguettes Chinoises	chinese	Mo-F
 node	2402805079	48.8916774	2.2409495	fast_food	Cojean Parvis	salad;sandwich	Mo-Fr 08:00-16:00		4	Place de la Défense			
 node	2405090461	48.8870399	2.3227684	bar	Au Petit Rozey	french	Mo-Sa 18:00-00:00	no					
 node	2405146649	48.8367937	2.2388970	fast_food	Veng Hour								
-node	2405943796	48.8472474	2.4372174	restaurant	Demain Peut-être			yes					
+node	2405943796	48.8472474	2.4372174	bar	Demain Peut-être			yes					
 node	2405943830	48.8470885	2.4371308	restaurant	Homer Lobster		Mo-Th 12:00-22:00; Fr-Sa 12:00-22:30	yes					
 node	2406016122	48.8917160	2.3461669	restaurant	L'Oxalys	french							
 node	2406017169	48.8906054	2.3436342	restaurant	Sourire de Saïgon	vietnamese			54	Rue du mont-Cenis	Paris		
@@ -4379,7 +4378,7 @@ node	2425366239	48.8472588	2.3686566	restaurant	Ommabab	korean	"Mo-Sa 12:00-14:3
 node	2425851367	48.8551162	2.3689340	fast_food	Poké Parisien		11:30-22:00						
 node	2425854704	48.8549640	2.3689756	cafe	Plaisir d'équiThé								
 node	2425855228	48.8545373	2.3690802	cafe	Le Génie			yes					
-node	2425856836	48.8539102	2.3699317	restaurant	La Pizza de Nico	pizza	"Mo-Fr 11:00-01:00; Dec 24,31 11:00-22:00"		2-4	Boulevard Richard-Lenoir	Paris		
+node	2425856836	48.8539102	2.3699317	restaurant	Folie Crabe	seafood	Mo-Th 13:00-23:00; Fr-Sa 12:00-23:30; Su 12:00-23:00	no	2	Boulevard Richard-Lenoir	Paris		
 node	2426482853	48.8469999	2.3690194	restaurant	L'Anecdote	french	Mo-Su 19:00-02:00	yes	237	Rue de Bercy	Paris		
 node	2428529815	48.8462894	2.4365111	restaurant	Château d'Or		"Mo-Su,PH 10:00-22:00"	no					
 node	2428529855	48.8450252	2.4362761	bar	Le Drapeau		"Mo-Fr 07:30-24:00, Sa,Su 08:30-23:00"	yes					
@@ -4615,7 +4614,6 @@ node	2523989143	48.8790716	2.3664351	bar	Le Bizz'art				167	Quai de Valmy	Paris	
 node	2524257434	48.8490374	2.2871412	cafe	Chatime	bubble_tea	Mo-Su 11:30-21:00	yes				56 bis	Place Saint-Charles
 node	2524572666	48.8647652	2.3664680	restaurant	Ya Lamaï	thai	"Mo-Sa 12:00-15:00, 19:00-23:00"	yes					
 node	2524648591	48.8171637	2.3210782	restaurant	Chez Camille	crepe		yes		Rue Sadi Carnot	Montrouge		
-node	2524648592	48.8171930	2.3209348	restaurant	Le Riadh			no	7	Rue Sadi Carnot	Montrouge		
 node	2524666350	48.8197206	2.3110853	bar	Café de l'Europe		Mo-Fr 07:30-20:00; Sa 09:00-19:00	yes					
 node	2524671133	48.8193411	2.3103481	restaurant	Miyakito	japanese		yes					
 node	2524701134	48.8179983	2.3087080	fast_food	Domino's Pizza	pizza	"Mo-Th,Su 11:00-14:30,18:00-22:30; Fr,Sa 11:00-14:30,18:00-23:00"						
@@ -4941,7 +4939,7 @@ node	2700277771	48.8237415	2.3254034	cafe	Porte d'Orléans			no
 node	2700561974	48.8622021	2.3495320	restaurant	IT	pizza;pasta;italian	11:00-23:00	yes					
 node	2702353802	48.8914978	2.3613459	restaurant	La Maison Thaï	thai	Tu-Su 11:00-20:00	no	2	Rue de l'Évangile	Paris		
 node	2704908570	48.8889311	2.3606709	cafe	Mandeeq			no					
-node	2705375933	48.8304492	2.3543210	fast_food	Crousty game	chicken							
+node	2705375933	48.8304492	2.3543210	fast_food	Crousty game	chicken	Mo-Su 11:00-23:00						
 node	2705375934	48.8304902	2.3544604	fast_food	Lüks	kebab;sandwich	11:00-02:00; Fr 11:00-15:00 closed	no	6	Rue du Père Guérin	Paris		
 node	2705375935	48.8303294	2.3543356	restaurant	Otakuni	japanese	"Mo-Sa 12:00-15:00,19:00-22:30"	no	6	Rue Bobillot	Paris		
 node	2705375936	48.8304333	2.3542652	fast_food	Dunk	burger	"18:00-23:00, Mo-Th 11:00-15:00, Sa-Su 11:00-23:00"						
@@ -5127,7 +5125,7 @@ node	2784299832	48.8423761	2.3259572	restaurant	Crêperie Plougastel	crepe	12:00
 node	2788019943	48.8195235	2.3065190	restaurant	Kazoku	japanese							
 node	2788019949	48.8195444	2.3066797	restaurant	Taste of Tibet	nepalese;indian;tibetan		no	154	Boulevard Gabriel Péri	Malakoff		
 node	2788062497	48.8174789	2.3073187	restaurant	L'atelier	portuguese		yes					
-node	2788471578	48.8394962	2.3497379	restaurant	L'Atelier	tea	"Mo-Tu 10:30-15:00,18:00-21:30; We-Th 10:30-21:30; Fr-Su 10:30-22:00"	yes				140	Rue Mouffetard
+node	2788471578	48.8394962	2.3497379	restaurant	L'Atelier	crepe;tea	"Mo-Tu 10:30-15:00,18:00-21:30; We-Th 10:30-21:30; Fr-Su 10:30-22:00"	yes				140	Rue Mouffetard
 node	2788471581	48.8396674	2.3497245	bar	17.45		"Mo-We 17:45-23:00, Th-Sa 17:45-24:00, Su 11:30-15:30"					136	Rue Mouffetard
 node	2788471583	48.8396212	2.3497285	fast_food	Compagnie des Glaces	ice_cream		yes				138	Rue Mouffetard
 node	2788471596	48.8401276	2.3498418	fast_food	Bocamexa	mexican		no				127	Rue Mouffetard
@@ -5351,7 +5349,7 @@ node	2864175353	48.8947384	2.3826531	restaurant	Delhi Bowl	indian		yes	4	Avenue 
 node	2864996801	48.8485214	2.3420120	cafe	Tabac de la Sorbonne								
 node	2864996901	48.8484255	2.3424106	restaurant	L'Écritoire		Mo-Su 08:00-23:00		3	Place de la Sorbonne			
 node	2866845693	48.8191107	2.3006492	cafe	100 Stress								
-node	2866848751	48.8191098	2.3004159	fast_food	Royal Pizza	pizza							
+node	2866848751	48.8191098	2.3004159	fast_food	Kebab street 76	pizza;burger;kebab;french_tacos	Mo-Su 11:00-02:00						
 node	2866856021	48.8193036	2.2999469	restaurant	Okayama	japanese		no					
 node	2867306998	48.8765242	2.3766910	restaurant	Bolivar Atlas	couscous	off						
 node	2867361376	48.8765381	2.3785538	restaurant	Casa di Marco	italian	"Mo-Su 12:00-14:30,19:30-22:30"						
@@ -5433,7 +5431,7 @@ node	2889980623	48.8825119	2.3706281	fast_food	Subway	sandwich	Mo-Su 10:30-24:00
 node	2893689101	48.8775700	2.2877800	restaurant	Janna	lebanese	"Mo-Su 11:30-14:30, 19:00-22:45"	yes					
 node	2893828822	48.8490802	2.3487998	restaurant	Lava		"Th-Sa 12:00-14:00, Tu-Sa 18:30-22:00"						
 node	2893835124	48.8503362	2.3905661	pub	The Green Goose		"Mo-Fr 12:00-14:30,17:00-02:00; Sa,Su 12:00-02:00"	yes					
-node	2895850101	48.8531322	2.3311560	bar	Orun		Lun/mar : 11h - 22h Mer/Jeu 11h - 23h Ven/Sam : 11h - 02h Dim : 12 - 22h		15	Rue Bernard Palissy	Paris	15	Rue Bernard Palissy
+node	2895850101	48.8531322	2.3311560	bar	Orun		"Mo,Tu 11:00-22:00, We,Th 11:00-23:00, Fr,Sa 11:00-02:00, Su 12:00-22:00"		15	Rue Bernard Palissy	Paris	15	Rue Bernard Palissy
 node	2895936801	48.8593290	2.3226650	cafe	Le Solférino	french		yes					
 node	2897679727	48.8499057	2.3433700	restaurant	Brasserie Balzar	french	Mo-Su 08:00-23:45	yes					
 node	2897679728	48.8502720	2.3431374	cafe	sidonie		Mo-Sa 10:30-19:30	yes					
@@ -5636,7 +5634,7 @@ node	2949835640	48.8830384	2.3739937	restaurant	Bar Restaurant Maison Caucasienn
 node	2951568406	48.8832913	2.3710887	fast_food	Les délices d'amour	kebab		yes					
 node	2951604594	48.8589454	2.2846779	bar	Le Franklin Passy			yes				1	Rue Benjamin Franklin
 node	2954931823	48.8592799	2.2849225	restaurant	Yi Sushi	japanese							
-node	2955472257	48.8623163	2.3093585	restaurant	AK	asian							
+node	2955472257	48.8623163	2.3093585	restaurant	Asian Kitchen	asian							
 node	2957565585	48.8409246	2.3056720	restaurant	L’Entredeux								
 node	2957797734	48.8804638	2.3705836	pub	Le Débit		Tu-Sa 17:00-24:00		164	Boulevard de la Villette	Paris		
 node	2957804827	48.8818738	2.3705641	fast_food	Les Délices d'Antalya	kebab							
@@ -5736,7 +5734,7 @@ node	2997420033	48.8895550	2.2842890	bar	Le Rallye
 node	2997420034	48.8896820	2.2841390	cafe	Au Bon Coin	french		yes					
 node	2997461733	48.8884920	2.2868660	cafe	Chez Louise	french		yes					
 node	3001176143	48.8754888	2.3889719	restaurant	Petit Naka	japanese	"Mo-Th 12:00-14:30,19:00-21:30; Fr 12:00-14:30,19:00-22:00; Sa 12:00-15:00,19:00-22:00; Su off"	no					
-node	3001948717	48.8715613	2.3572947	restaurant	Wanted Café Paris			yes				70	Rue Du Faubourg Saint-Martin
+node	3001948717	48.8715613	2.3572947	restaurant	Le Dix			yes				70	Rue Du Faubourg Saint-Martin
 node	3007320283	48.8833171	2.3822598	fast_food	Douâa sushi								
 node	3007346385	48.8847149	2.3814459	restaurant	Arlequin des Grands Lacs				9	Rue du Rhin	Paris		
 node	3007350338	48.8848827	2.3813449	cafe	Le Petit Rhin								
@@ -5912,8 +5910,7 @@ node	3089669633	48.8690946	2.3675657	restaurant	Canal Thaï		"Mo-Su 11:30-15:00,
 node	3092522640	48.8569384	2.3778493	restaurant	Les Stars du Ravioli	chinese		no	2	Rue Popincourt	Paris		
 node	3092534910	48.8568791	2.3783866	fast_food	La libanaise								
 node	3092569704	48.8573696	2.3791200	bar	L'Horizon			yes	93	Rue de la Roquette	Paris		
-node	3092676201	48.8357873	2.4065510	fast_food	Burger King	burger	Mo-We 10:30-24:00; Th 12:00-24:00; Fr-Su 10:30-24:00; PH 11:00-24:00	yes					
-node	3092772429	48.8766126	2.3543447	cafe	L'Aubrac			yes				19	Rue de Chabrol
+node	3092676201	48.8357873	2.4065510	fast_food	Burger King	burger	Mo-We 10:30-24:00; Th 12:00-24:00; Fr-Su 10:30-24:00; PH 11:00-24:00	sidewalk					
 node	3092773729	48.8768762	2.3535796	restaurant	Pleine Mer	seafood	"Tu-Sa 10:30-15:00,16:00-22:30, Su 10:30-13:00"	no				22	Rue de Chabrol
 node	3098281089	48.8920550	2.3461008	restaurant	L'Atelier Jules			yes					
 node	3098460834	48.8665755	2.3603554	restaurant	Briola Brunch & Lunch				77	Rue de Turbigo	Paris		
@@ -5936,7 +5933,6 @@ node	3102987744	48.8707266	2.3515964	restaurant	Paranthèse	brunch	Mo-Fr 09:00-1
 node	3103408830	48.8904606	2.3790788	restaurant	La Péniche du 19ème								
 node	3103408837	48.8909861	2.3776466	cafe	Le cadre noir	french		yes	102	Avenue de Flandre	Paris		
 node	3103409231	48.8907119	2.3781803	restaurant	Double Bonheur	asian			11bis	Rue de Joinville	Paris		
-node	3103409434	48.8905242	2.3789252	cafe	Taiwan Xing Fu Tang	bubble_tea							
 node	3103409731	48.8906831	2.3786293	restaurant	Yi Xian Yuan	chinese							
 node	3103985787	48.8559900	2.3790688	cafe	Le Cru Rollin		"Mo 00:00-02:00, 08:00-23:59; Tu 00:00-02:00, 08:02-23:59; We-Fr 00:00-02:00, 07:00-23:59; Sa 08:02-23:59; Su 00:00-02:00, 12:00-23:59"	yes	156	Avenue Ledru-Rollin	Paris	156	Avenue Ledru Rollin
 node	3103989238	48.8554203	2.3787301	bar	Izem			yes	152	Avenue Ledru-Rollin	Paris		
@@ -6055,7 +6051,7 @@ node	3157885438	48.8537389	2.3700602	restaurant	Le Paradis du Fruit		"Mo-Th,Su 0
 node	3159336350	48.8462680	2.3957143	restaurant	Joe’s Pasta	italian						6	Rue Fabre d'Églantine
 node	3161149524	48.8859890	2.3476184	bar	L'Escale		Tu-Su 09:00-02:00	no				34	Rue de Clignancourt
 node	3161408422	48.8744634	2.3207611	restaurant	Ïnouï	french	Su off		109	Boulevard Haussmann	Paris		
-node	3164576332	48.8642397	2.3685947	fast_food	Heng Heng								
+node	3164576332	48.8642397	2.3685947	fast_food	Heng Heng			sidewalk					
 node	3164577162	48.8642126	2.3684893	restaurant	Caffé Panem								
 node	3164578041	48.8647570	2.3681007	fast_food	Eleven Food								
 node	3164581646	48.8654635	2.3685232	restaurant	Comme à la maison	asian							
@@ -6127,7 +6123,7 @@ node	3181233572	48.8556644	2.3750382	restaurant	Brother Sister			yes	72	Rue de l
 node	3181243391	48.8535269	2.3378673	fast_food	Le Camion qui Fume	burger	"Mo-Th,Su 11:30-14:30,19:00-22:00, Fr 11:30-14:30,19:00-22:30, Sa 11:30-22:30"	no					
 node	3181245056	48.8555370	2.3754228	restaurant	Coco Poke Time	poke;Hawaii	"Tu-Su 12:00-15:00,19:00-23:00"	yes					
 node	3181284285	48.8465511	2.3138238	restaurant	Le Messager				28	Rue du Général Bertrand	Paris		
-node	3181710641	48.8689558	2.3348920	restaurant	Kintaro	japanese	Mo-Su 11:30-22:15	no				24	Rue Saint-Augustin
+node	3181710641	48.8689558	2.3348920	restaurant	Kintaro	japanese	Mo-Su 11:30-22:15	no			Paris	24	Rue Saint-Augustin
 node	3181710642	48.8575081	2.3495606	cafe	Le P'tit Bistrot	french	Mo-Fr 07:00-23:00; Sa 09:00-23:00	yes	8	Rue Saint-Martin			
 node	3181710643	48.8759088	2.3029263	restaurant	Les 110 de Taillevent	french							
 node	3181869791	48.8321392	2.3033632	restaurant	Star Belle Sushi	japanese							
@@ -6163,7 +6159,6 @@ node	3195385034	48.8644997	2.3655947	fast_food	808 Mac and Cheese	burger		no
 node	3195387195	48.8643464	2.3656985	cafe	Le Temple								
 node	3197151581	48.8690573	2.3638812	restaurant	Restaurant Nie de Bonheur	chinese						7	Rue Léon Jouhaux
 node	3197153967	48.8679230	2.3658769	restaurant	Elià		"Mo-Sa 12:00-15:00,19:00-23:00"						
-node	3197165287	48.8650522	2.3663679	restaurant	Arlette			no					
 node	3197251626	48.8238953	2.2611101	restaurant	Samurai	japanese	"Mo-Su 12:00-15:30,06:30-22:30"						
 node	3199477446	48.8379026	2.3452878	restaurant	Le Languedoc	french	"Th-Mo 12:00-14:00,19:00-22:00"	no					
 node	3199860962	48.8655889	2.3572377	cafe	L'Attirail Café		"Mo-Sa 09:00-02:00, Su 09:00-17:00"						
@@ -6187,7 +6182,7 @@ node	3201875680	48.8629825	2.3673447	bar	Bar du Cirque		Tu-Su 16:00-02:00
 node	3201879208	48.8626388	2.3674951	restaurant	Le Centenaire	french	Mo-Sa 07:00-02:00		104	Rue Amelot			
 node	3201884105	48.8629894	2.3679436	fast_food	L'indien				5	Rue Oberkampf	Paris		
 node	3201884106	48.8630177	2.3680144	fast_food	Wan Gourmand	chinese	closed						
-node	3202270299	48.8809219	2.3467523	restaurant	Petrelle	french	Tu-Sa 20:00-22:00		34	Rue Pétrelle	Paris		
+node	3202270299	48.8809219	2.3467523	restaurant	Pétrelle	french	"Tu-Fr 19:30-22:00; Sa,Su 12:30-15:00,19:30-22:00"		34	Rue Pétrelle	Paris		
 node	3203039866	48.8642859	2.3657337	fast_food	#NoComment	pizza	"Tu-Th 12:00-15:00, 19:00-23:00, Fr,Sa 12:00-15:00, 19:30-00:00; Su 19:00-23:00"						
 node	3204800261	48.8573905	2.3775218	bar	Chez Gaya			yes	10	Rue Popincourt	Paris		
 node	3204817212	48.8615889	2.3733990	cafe	Le Flash			yes					
@@ -6643,7 +6638,7 @@ node	3396587403	48.8608323	2.3445264	restaurant	Mimosa		Mo-Sa 11:30-23:30	yes	27
 node	3396853734	48.8698395	2.3799857	restaurant	Le Hérisson	french	Tu-Th 13:00-24:00; Fr-Sa 13:00-02:00	sidewalk				78	Boulevard De Belleville
 node	3396853742	48.8699830	2.3798062	cafe	Musa			sidewalk					
 node	3396907066	48.8627967	2.3599116	restaurant	Da Melo								
-node	3396913308	48.8622711	2.3595454	restaurant	Dessance		Tu-Sa 18:30-21:45		74	Rue des Archives			
+node	3396913308	48.8623177	2.3596024	restaurant	Dessance		Tu-Sa 18:30-21:45	no	74	Rue des Archives			
 node	3396920973	48.8628866	2.3600080	restaurant	Mezzomezzo	italian							
 node	3397114839	48.8773290	2.2928113	restaurant	Le Pont de Tokyo	japanese							
 node	3397114840	48.8773443	2.2928739	fast_food	Royal Acacias	chinese							
@@ -6748,7 +6743,7 @@ node	3430529393	48.8655236	2.3518622	fast_food	Sushi Wasabi	japanese		yes	93	Bou
 node	3430529493	48.8654654	2.3518340	restaurant	Huo Yan Shan	uyghur		no	93	Boulevard de Sébastopol			
 node	3434450271	48.8390748	2.4006273	restaurant	Le Chalet	french			18	Rue Sidi-Brahim	Paris		
 node	3434564233	48.8931110	2.3505620	restaurant	Le Supercoin	french	"Mo off, Tu-Th 17:00-23:30, Su 17:00-23:30, Tu-Th 12:00-14:00, Fr 12:00-14:00,17:00-01:30, Sa 17:00-01:30"	yes	17	Rue Boinod	Paris		
-node	3435006721	48.8542600	2.3071457	restaurant	Zia		Mo-Sa 12:30-21:30; Su 11:00-16:00		22	Avenue de Tourville			
+node	3435006721	48.8542600	2.3071457	restaurant	Zia		"Mo, Th, Fr 10:00-15:00; Sa, Su 09:00-16:00"						
 node	3438053658	48.8759223	2.3446082	restaurant	Matsuyama	japanese	"Mo-Fr 11:30-15:00, 18:30-00:30; Su 18:00-00:30"		72	Rue la Fayette			
 node	3438053661	48.8757847	2.3439762	cafe	Kun			yes	68	Rue La Fayette	Paris		
 node	3438053662	48.8761792	2.3445282	cafe	Starbucks	coffee_shop	Mo-Sa 07:30-18:45; Su 08:00-18:45	yes					
@@ -6827,7 +6822,7 @@ node	3461689396	48.8734014	2.3205103	fast_food	Label Ferme		Mo-Fr 11:45-14:15	no
 node	3461691495	48.8718399	2.3216474	cafe	Le Malesherbes								
 node	3461703394	48.8735547	2.3203322	bar	Le Rugby		Mo-Fr 07:00-23:00	yes	2	Rue Roquépine			
 node	3461703397	48.8713716	2.3220344	restaurant	Jour Malesherbes							13	Boulevard Malesherbes
-node	3461705894	48.8733893	2.3204120	pub	Le Huit								
+node	3461705894	48.8733893	2.3204120	pub	Le Huit			sidewalk					
 node	3461708797	48.8743054	2.3188358	restaurant	L'Interlude			yes					
 node	3461732793	48.8738866	2.3193920	restaurant	Yuzumi	japanese		no					
 node	3461732893	48.8737427	2.3200575	restaurant	Minami Umi	japanese	"Mo-Sa 11:45-15:00,17:30-22:00; Su 17:30-22:00; PH closed"						
@@ -6862,7 +6857,7 @@ node	3475271593	48.8580557	2.3458383	restaurant	Yahmi			yes
 node	3475271594	48.8580000	2.3460592	cafe	Café Joly			yes					
 node	3475328193	48.8620509	2.3541220	fast_food	Banger Burger	burger		yes					
 node	3476340993	48.8497753	2.3469544	restaurant	Sumo	japanese;chinese	"18:30-23:00, Mo-Sa 11:00-15:00"		7	Rue du Sommerard			
-node	3477003004	48.8589351	2.3464125	cafe	Le Benjamin		Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00	sidewalk	53	Rue de Rivoli			
+node	3477003004	48.8589351	2.3464125	restaurant	Café Benjamin		Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00	sidewalk	53	Rue de Rivoli			
 node	3479384402	48.8929834	2.4545641	restaurant		japanese							
 node	3480107179	48.8556522	2.3598324	cafe	Le Bûcheron			yes	14	Rue de Rivoli			
 node	3481696198	48.8612604	2.3751978	restaurant	Boker		Mo-Sa 12:00-17:00		1	Rue Saint-Ambroise			
@@ -6921,7 +6916,7 @@ node	3503032058	48.8748806	2.3255684	fast_food	La Pause Libanaise Street Food	le
 node	3506647955	48.8251672	2.2895392	restaurant	Sushi Izakaya	japanese;sushi	"Mo-Su 18:00-22:30, Mo-Sa 11:00-14:30; PH off"		38 bis				
 node	3506897281	48.8309871	2.3746990	restaurant	Le Soixante Douze	caribbean	Mo-Su 17:00-23:30	yes	72	Rue du Chevaleret		72	Rue du Chevaleret
 node	3508777785	48.8192952	2.2877177	fast_food	Caverne à Pizza		Mo-Sa 11:00-23:00; Su 12:00-23:00						
-node	3511684407	48.8973116	2.2905411	restaurant	Grill and Burgers	burger	"Mo-Th 11:45-15:00,18:30-23:00; Fr,Sa 11:45-15:00,18:30-23:30"						
+node	3511684407	48.8973116	2.2905411	restaurant	Grill and Burgers	burger	"Mo-Th 11:45-15:00,18:30-23:00; Fr,Sa 11:45-15:00,18:30-23:30"	yes					
 node	3512023885	48.8868368	2.3381841	restaurant	La Boîte aux Lettres	french			108	Rue Lepic			
 node	3512169293	48.8852330	2.2931970	restaurant	Champotes								
 node	3512343285	48.8616740	2.3508982	bar	L'Amphi Beaubourg		Tu-Th 17:00-02:00; Fr-Sa 17:00-05:00	no	62	Rue Quincampoix		62	Rue Quincampoix
@@ -7101,7 +7096,7 @@ node	3617859640	48.8405835	2.4002799	bar	Bar & Beer Picpus		"Mo-Su 00:00-02:00, 
 node	3617859643	48.8403135	2.3994333	restaurant	Nouvelle Amitié	japanese	"Su-Fr 11:30-15:00,18:30-22:00"						
 node	3617859674	48.8398157	2.3975076	bar	Aïre Ona			no					
 node	3617859675	48.8398257	2.3985490	cafe	Raimo			yes					
-node	3619940394	48.8600248	2.3099774	restaurant	La Recrutement		Mo-Su 07:00-02:00		36	Boulevard de la Tour Maubourg	Paris		
+node	3619940394	48.8600248	2.3099774	restaurant	La Recrutement	french	Mo-Su 07:00-02:00		36	Boulevard de la Tour Maubourg	Paris		
 node	3621390697	48.8762041	2.3687310	restaurant	Ata Drakat			yes				1	Rue Vicq d'Azir
 node	3621407354	48.8595266	2.3864960	bar	L'Artiste		Mo-Sa 08:00-01:00	yes				153	Rue De La Roquette
 node	3621407636	48.8627127	2.3870028	fast_food	Paristanbul	kebab		no	154	Rue du Chemin Vert			
@@ -7221,7 +7216,7 @@ node	3655699874	48.9006172	2.3159633	restaurant	Bonheur De Clichy	chinese;buffet
 node	3655998026	48.8739692	2.3435445	restaurant	Le Beaucé	french		no					
 node	3656045191	48.9006447	2.3072997	restaurant	Le Galichon (fermé ?)	french;regional				Rue Henri Barbusse			
 node	3656822371	48.8656212	2.3307716	cafe	La Coupe d'Or								
-node	3656895427	48.8476679	2.3712609	cafe	Le Paris Lyon			yes					
+node	3656895427	48.8476679	2.3712609	cafe	Ripaille			yes					
 node	3656895852	48.8473632	2.3715330	fast_food	Le Crémieux	bistro	09:00-21:30	yes					
 node	3656895925	48.8463104	2.3716432	restaurant	La Traversée de Paris			yes					
 node	3657229929	48.8906155	2.3455902	bar	Le 17.45 Ramey		"Th-Sa 17:45-01:00; Tu,We 17:45-24:00"					54	Rue Ramey
@@ -7679,8 +7674,8 @@ node	3878454459	48.8759737	2.3688048	cafe	Le Verre Taquin			yes				22	Rue Juliet
 node	3878454460	48.8760693	2.3680367	cafe	Le Lutétia		Mo-Fr 07:00-20:00; Sa 08:00-20:00	sidewalk				47	Rue de la Grange aux Belles
 node	3878812649	48.8447832	2.4381732	restaurant	La Table des Troys	french	"Mo-Th 12:00-14:45,19:00-22:30; Fr 12:00-14:45,19:00-23:00; Sa 12:00-15:00,19:00-23:00; Su 12:00-22:00"	yes	2 bis	Avenue de Paris	Vincennes		
 node	3878917072	48.8515551	2.3446132	restaurant	Pirosmani	georgian							
-node	3880134824	48.8767025	2.2305247	restaurant	Casalingo								
-node	3880134825	48.8766395	2.2306263	restaurant	Casse-Croûte								
+node	3880134824	48.8767025	2.2305247	restaurant	Casalingo		Mo-Sa 12:00-22:30						
+node	3880134825	48.8766395	2.2306263	restaurant	Casse-Croûte		Tu-Su 11:00-01:00; Mo off						
 node	3880874810	48.8451259	2.3208317	restaurant	Nina Sushi	japanese							
 node	3881811459	48.8949686	2.3852196	cafe	À la folie		Mo-Tu off; We 16:00-24:00; Th 17:00-24:00; Fr 17:00-02:00; Sa 12:00-02:00; Su 12:00-24:00	yes	26	Avenue Corentin Cariou			
 node	3885205815	48.8738394	2.3509921	cafe	La Réclame		"Mo-Fr 11:45-14:30, Mo,Tu,Th 16:30-19:00 open ""épicerie uniquement"""					34	Rue des Petites-Écuries
@@ -7811,7 +7806,6 @@ node	3980224337	48.8630522	2.3346843	cafe	Rivoli Café
 node	3980224338	48.8630034	2.3347430	cafe	Les Aigles								
 node	3980224349	48.8612843	2.3401465	restaurant	L'étoile de Rivoli	chinese		no			Paris		
 node	3980224353	48.8609356	2.3411543	cafe	Auguste			yes				154	Rue de Rivoli
-node	3980242966	48.8655852	2.3086932	restaurant	Sogenes Restaurateur							5 bis	Rue François 1er
 node	3980333607	48.8570220	2.2864802	cafe	Kennedy Eiffel			yes					
 node	3980384402	48.8567626	2.3551515	cafe	Caly			no					
 node	3980384403	48.8566166	2.3557792	cafe	L'Étincelle		07:30-02:00	pedestrian_zone	42 Bis	Rue de Rivoli	Paris		
@@ -7887,6 +7881,7 @@ node	4016883493	48.8764427	2.3571653	fast_food	Yummy	asian	"Mo-Su,PH 11:00-23:00
 node	4016883494	48.8762431	2.3568946	restaurant	Station Nord-Est							15	Rue du 8 Mai 1945
 node	4016900396	48.8764663	2.3570467	cafe	La Consigne							10	Rue du 8 Mai 1945
 node	4016900399	48.8762581	2.3567955	fast_food	Burger Addict	burger						15	Rue du 8 Mai 1945
+node	4017917689	48.8464656	2.3700953	fast_food	Épicerie Yucos	french;sandwich;salad	Mo-Sa 10:00-20:00						
 node	4023276169	48.9019373	2.4012537	restaurant	La Maison		06:00-21:00		61	Rue Cartier Bresson	Pantin		
 node	4025395295	48.8849322	2.3207333	restaurant	BREIZH Café - Batignolles	crepe;pancakes		yes					
 node	4026891628	48.9004517	2.3953727	bar									
@@ -7904,10 +7899,10 @@ node	4035265852	48.9004557	2.3949542	fast_food	Restaurant Cirta Plus	burger			51
 node	4035265853	48.9003094	2.3950656	bar	Aux Sportifs				49	Avenue Édouard Vaillant			
 node	4036542189	48.8513410	2.3393279	bar	Monsieur Le Zinc Odéon		"Tu-Th 18:00-23:59; Fr 00:00-01:00, 18:00-23:59; Sa 00:00-01:30, 18:00-23:59; Su 00:00-01:30"					13	Rue Monsieur Le Prince
 node	4038906089	48.8802109	2.3465617	cafe	Loufoque		Tu-Sa 17:00-24:00						
-node	4038906093	48.8791284	2.3457105	bar	La Panthère Ose								
+node	4038906093	48.8793665	2.3458455	bar	La Panthère Ose								
 node	4038906094	48.8792031	2.3455061	restaurant	Bep - Restaurant Vietnamien								
 node	4038906095	48.8790779	2.3454089	restaurant	Lazu								
-node	4038906196	48.8789667	2.3455852	bar	Corneil 36								
+node	4038906196	48.8789667	2.3455852	restaurant	Le Comptoir Lazu								
 node	4038906290	48.8793326	2.3456084	fast_food	Yong	chinese	"Tu-Su 12:00-14:30,19:00-22:30"						
 node	4040156219	48.8443021	2.3418537	bar	La Bonbonnière		Mo-We 07:30-00:00; Th-Sa 07:30-02:00; Su off					36	Rue Gay-Lussac
 node	4040156220	48.8444565	2.3417939	fast_food	Hanna Citrus		Mo-Fr 11:00-19:00; Sa-Su off						
@@ -8043,7 +8038,7 @@ node	4111271799	48.8215482	2.3684358	bar	L'Arche 13		Tu-Fr 07:00-20:00; Sa 07:30
 node	4111457689	48.8373851	2.3544430	restaurant	Chez Meilan	asian	"Mo-Su 12:00-14:00, 19:00-22:00"		65 bis	Boulevard Saint-Marcel			
 node	4111497493	48.8533657	2.3370860	ice_cream	Grom	ice_cream	Apr-Sep: Mo-Th 12:00-23:30; Apr-Sep: Fr 12:00-00:30; Apr-Sep: Sa 11:00-00:30; Apr-Sep: Su 11:00-23:30; Oct-Mar: Mo-Th 12:30-22:30; Oct-Mar: Fr-Sa 12:30-24:00; Oct-Mar: Su 11:30-22:30	yes					
 node	4111555907	48.8531700	2.3377708	restaurant	Ippudo	ramen	"Tu-Th 12:00-15:00, 18:00-22:00; Fr 12:00-15:00, 18:00-23:00; Sa 12:00-23:00; Su 12:00-22:30"		14	Rue Grégoire de Tours			
-node	4111880547	48.8604728	2.3466897	bar	Brasserie Maison Rouge		"Mo-Su 00:00-01:00, 07:00-23:59"	yes	12	Rue de la Ferronnerie	Paris	12	Rue De La Ferronnerie
+node	4111880547	48.8604728	2.3466897	restaurant	Célestine	french	"Mo-Su 00:00-02:00, 07:30-23:59"	yes	12	Rue de la Ferronnerie	Paris	12	Rue De La Ferronnerie
 node	4111880549	48.8610361	2.3481171	fast_food	Krousty Sabaïdi	asian	11:30-02:00		16	Rue Berger	Paris		
 node	4111880629	48.8636454	2.3465401	restaurant	Bistro Burger	burger	Mo-Sa 11:30-23:00; Su 12:00-23:00	yes	26	Rue Montorgueil	Paris		
 node	4114527227	48.8930250	2.3416925	restaurant	Sunset		09:00-02:00	yes	100	Rue Ordener	Paris		
@@ -8246,7 +8241,7 @@ node	4230053590	48.8348791	2.2914730	restaurant	Le Borobudur	indonesian	"Tu-Sa 1
 node	4230210921	48.8877216	2.2273966	fast_food	Burger’ppétit	burger							
 node	4230210933	48.8876347	2.2273878	fast_food	Pizz' Appétit	pizza	"Mo-Th 11:00-15:15; Fr 18:00-23:00; Sa,Su 11:00-15:00"						
 node	4230615493	48.8540212	2.4000760	restaurant	Paris Polska	polish							
-node	4236992791	48.8595680	2.3063772	restaurant	Le Malabar								
+node	4236992791	48.8595680	2.3063772	restaurant	Le Malabar	french							
 node	4239277000	48.8360807	2.3241025	restaurant	Madame Ngo	vietnamese	"Mo-Sa 12:00-14:30,19:00-22:30"	yes	96	Rue Daguerre			
 node	4239277001	48.8356670	2.3252126	restaurant	Gajardo	italian	Mo-Th 12:00-20:30; Fr-Sa 12:00-21:30					82	Rue Daguerre
 node	4239299605	48.8358145	2.3248148	restaurant	Chez Joy	thai	"Mo-Fr 11:30-15:00,18:00-22:00; Sa 11:30-17:00"	sidewalk	84	Rue Daguerre			
@@ -8269,7 +8264,7 @@ node	4254904587	48.8228987	2.3031654	fast_food	Sucré & Salé	crepe	"Mo-Fr 11:30
 node	4256904191	48.8509882	2.4184619	restaurant	Gamsa				49	Rue Armand Carrel			
 node	4257333892	48.8732122	2.3632158	fast_food	Plan D - Dwich & Glace	sandwich;ice_cream	"Mo,Tu 12:00-15:30; We-Fr 12:00-15:30,19:00-21:30; Sa 12:00-21:30; Su 12:00-19:00"	yes				22	Rue des Vinaigriers
 node	4257508295	48.8678318	2.3551712	bar	Bon Esprit	tapas	Mo-Fr 08:00-02:00; Sa 17:00-02:00	yes	310	Rue Saint-Martin	Paris	310	Rue Saint-Martin
-node	4257546490	48.8698058	2.3558532	restaurant	Le Bec Fin - chez Saïd	arab						15	Rue du Faubourg Saint-Martin
+node	4257546490	48.8698058	2.3558532	restaurant	Le Bec Fin - Chez Saïd	arab						15	Rue du Faubourg Saint-Martin
 node	4257560292	48.8724153	2.3573889	cafe	Soucoupe				75	Rue du Faubourg Saint-Martin			
 node	4257560293	48.8724331	2.3577470	restaurant	Les Saveurs du Monde	african						84	Rue du Faubourg Saint-Martin
 node	4257560399	48.8701365	2.3563465	fast_food	Osè ! Afro Streetfood	african	Mo-Sa 11:30-22:00					34	Rue du Faubourg Saint-Martin
@@ -8416,7 +8411,7 @@ node	4352573890	48.8281749	2.3720555	fast_food	Domino's	pizza	"Mo-Th 11:30-14:30
 node	4352807121	48.8542481	2.3382612	cafe	Café d'Auteur		"Mo-Tu 08:00-17:00, Th-Fr 08:00-18:00, Sa-Su 10:00-20:00"						
 node	4352818663	48.8780306	2.2871881	restaurant	Ristorante de Luca								
 node	4352845168	48.8780466	2.2874245	restaurant	Lou Bistrot		Mo-Fr 12:00-14:30					4	Rue Du Débarcadère
-node	4352960389	48.8770620	2.3522139	restaurant	Haweli House	indian	"Mo-Su 12:00-14:30,18:45-23:30"	no				36	Rue de Chabrol
+node	4352960389	48.8770620	2.3522139	restaurant	Haweli House	indian	"Mo-Su 12:00-14:30,18:45-23:30"	no	36	Rue de Chabrol	Paris	36	Rue de Chabrol
 node	4355994893	48.8844524	2.3196245	restaurant	Chicahualco	mexican	"Tu-Fr 19:00-23:00; Sa 19:00-23:00,12:00-14:30; Su,Mo off"	no	77	Rue la Condamine	Paris		
 node	4356465689	48.8721606	2.3088868	restaurant	Café Poète		"Mo 08:00-23:59; Tu-Fr 00:00-01:00, 08:00-23:59; Sa 00:00-01:00, 11:00-23:59"	yes				98	Rue La Boétie
 node	4356548569	48.8270857	2.3677812	fast_food	Good Time	kebab						81	Rue de Tolbiac
@@ -9307,7 +9302,7 @@ node	4887269424	48.8818731	2.3148261	cafe	Café Boh'm			yes	2	Rue de Tocqueville
 node	4887337427	48.8824994	2.3147120	cafe	Le Village Café		Mo-Su 07:00-01:30	yes	22	Rue de la Terrasse			
 node	4887337529	48.8824064	2.3141431	restaurant	Le Café de Raphaëlle	breakfast;coffee_shop;french	Mo-Su 08:00-23:30	yes	15	Rue de la Terrasse			
 node	4887337530	48.8823724	2.3152161	fast_food	Falafel			no					
-node	4887395521	48.8814981	2.3149271	fast_food	Sushi Shop	sushi		yes				3	Avenue de Villiers
+node	4887395521	48.8814981	2.3149271	fast_food	Sushi Shop	sushi	Mo-Sa 11:00-23:45; Su 12:00-23:45	yes				3	Avenue de Villiers
 node	4887706720	48.8828080	2.3419562	restaurant	Le Bon Bock	french	Su 12:00-23:00; We-Fr 18:30-23:30; Sa 12:00-23:30					2	Rue Dancourt
 node	4888434921	48.8541202	2.3876557	restaurant	Chez Wang		"Mo-Sa 11:30-14:29,18:00-23:00"						
 node	4888528008	48.8966353	2.2359036	cafe	Le Vinci								
@@ -9339,7 +9334,7 @@ node	4903324722	48.8978090	2.3748703	restaurant	Nobinobi	japanese	Mo-Su 11:00-22
 node	4903397461	48.8531013	2.3313953	restaurant	Cherry		07:00-23:00					1	Rue du Sabot
 node	4903509453	48.8407248	2.3918819	restaurant	Paris Breizh	crepe	"Mo-Sa 12:00-14:30,19:00-22:30; Su 18:30-22:15 ""à emporter seulement"""						
 node	4903780329	48.8318342	2.3284820	fast_food	Iris du Liban	lebanese		sidewalk					
-node	4903781336	48.8419261	2.3901321	restaurant	Chez Funda le village	kurdish;mediterranean	Mo-Sa  11:00-23:00; Su  11:00-17:00		38	Allée Vivaldi	Paris		
+node	4903781336	48.8419261	2.3901321	restaurant	Chez Funda le village	kurdish;mediterranean	Tu-Sa 11:00-23:00; Su 11:00-17:00		38	Allée Vivaldi	Paris		
 node	4903781337	48.8392717	2.3895247	cafe	Le Métro								
 node	4903781340	48.8693727	2.3476839	restaurant	La Boissonière		"Mo-Fr 12:00-14:30,18:00-02:00; Sa 18:00-02:00"	yes				17	Rue Poissonnière
 node	4903781668	48.8458963	2.3833976	fast_food	Rayan	lebanese		yes	11	Rue Chaligny	Paris		
@@ -9421,7 +9416,6 @@ node	4937400031	48.8639729	2.3416989	restaurant	Valentino	italian	"Mo 12:00-14:3
 node	4944559721	48.8499078	2.2912783	restaurant	Le Volant Basque		Tu-Sa 12:00-22:45; Mo 19:00-22:45					13	Rue Béatrix Dussane
 node	4944559821	48.8594813	2.3059809	cafe	Starbucks	coffee_shop	Mo-Th 07:30-20:00; Fr 07:30-20:30; Sa 08:00-20:30; Su 08:00-20:00					90	Rue Saint-Dominique
 node	4944559921	48.8545530	2.2953320	restaurant	Firmine	pasta;italian;pizza	Mo-Su 11:30-23:30	yes				38 bis	Avenue de Suffren
-node	4945934152	48.8613812	2.3513753	restaurant	Konbi	japanese	Mo-Su 10:00-22:00	yes	139	Rue Saint-Martin	Paris		
 node	4946643429	48.8527994	2.3240838	cafe	Grace Café	coffee_shop;dessert	Mo-Su 08:00-18:00	yes	8	Rue de Commaille	Paris		
 node	4946643431	48.8688342	2.3577492	cafe	Oni Coffee Shop		Mo-Fr 09:00-19:00; Sa-Su 10:00-15:00	yes	10	Boulevard Saint-Martin			
 node	4946643432	48.8538305	2.3404292	bar	Les Caractères		"Mo-Th 18:00-02:00; Fr,Sa 18:00-05:00"	no					
@@ -9674,7 +9668,7 @@ node	5029982222	48.8778720	2.3493071	restaurant	Abri							92	Rue du Faubourg Po
 node	5029994921	48.8750532	2.3387445	restaurant	Louis							23	Rue de la Victoire
 node	5030026521	48.8566590	2.3275506	restaurant	L'Atelier de Joël Robuchon		"Mo-Su 11:30-15:30, 18:30-23:55"					5	Rue de Montalembert
 node	5030031422	48.8600385	2.3155344	restaurant	Pre'velle								
-node	5030300522	48.8663234	2.3099159	restaurant	Restaurant Lasserre	fine_dining	"Tu-We, Sa 19:00-22:00; Th-Fr 12:00-22:00"					17	Avenue Franklin Delano Roosevelt
+node	5030300522	48.8663234	2.3099159	restaurant	Lasserre	fine_dining	"Tu-We, Sa 19:00-22:00; Th-Fr 12:00-22:00"					17	Avenue Franklin Delano Roosevelt
 node	5030300523	48.8851871	2.3358188	restaurant	Ristorante AI Caratello	italian			5	Rue Audran			
 node	5030300525	48.8530335	2.3379051	restaurant	L'Ouzeri	greek							
 node	5030306022	48.8674023	2.3097941	restaurant	Le Clarence	fine_dining	"Mo-Sa 12:30-14:00, 19:30-21:30"					31	Avenue Franklin Delano Roosevelt
@@ -9851,7 +9845,7 @@ node	5138361527	48.8933746	2.3404054	restaurant	Le Safari	indian	"Mo-Su 12:00-14
 node	5138626405	48.8845441	2.3412300	restaurant	Le Potager du Père Thierry	french	Mo-Su 19:00-24:00					16	Rue des Trois Frères
 node	5139145287	48.8268713	2.3687115	fast_food	Bobun 2 go	chinese;vietnamese	"Mo-Sa 11:00-15:00, 18:00-22:30"	no					
 node	5141737907	48.8732225	2.3904561	fast_food	Afrik'n'Fusion	african							
-node	5141739383	48.8716699	2.3925211	bar	Mr. Culbuto							294	Rue Des Pyrénées
+node	5141739383	48.8716699	2.3925211	bar	Mr. Culbuto							294	Rue des Pyrénées
 node	5141740253	48.8716029	2.3926422	restaurant	Les Nouveaux Sauvages								
 node	5144143174	48.8246344	2.3642243	restaurant	Pho13	vietnamese	Mo-Su 11:00-23:00	no				66	Avenue d'Ivry
 node	5144143176	48.8246574	2.3643315	fast_food	Chicken World	fried_chicken		no				66	Avenue d'Ivry
@@ -9934,7 +9928,7 @@ node	5175385070	48.8727151	2.4040800	fast_food	Pizza d'Haxo
 node	5175385071	48.8728756	2.4040130	restaurant	Haxo Sushi	sushi							
 node	5175899321	48.8916244	2.3499601	bar	Le Repaire			no					
 node	5176046649	48.8481083	2.3965524	cafe	Bonne Journée								
-node	5178213521	48.8639328	2.2875892	restaurant	Mokus L'Ecureuil	italian_pizza	Mo-Su 11:00-23:00	yes	116	Avenue Kléber			
+node	5178213521	48.8639328	2.2875892	restaurant	Mokus	italian_pizza	Mo-Su 11:00-23:00	yes	116	Avenue Kléber			
 node	5178213522	48.8608241	2.3670007	cafe	Used Book Café	teahouse			111	Boulevard Beaumarchais	Paris		
 node	5178213722	48.8532051	2.3370988	restaurant	Huguette Bistro de la Mer		Mo-Su 12:00-23:30						
 node	5178611022	48.8911777	2.3759647	restaurant	Tasska	lebanese			195	Rue de Crimée	Paris		
@@ -10134,7 +10128,7 @@ node	5275610308	48.8654062	2.3573987	cafe	2D Atelier		Mo-Su 12:00-20:30	yes
 node	5276287939	48.8905617	2.3453682	restaurant	Euphorie			no	61	Rue Ramey	Paris		
 node	5278438416	48.8746334	2.4035730	bar	SOR	local;organic	Tu-Sa 14:00-23:59; Su 14:00-22:00	yes	3	Rue des Tourelles	Paris		
 node	5281880145	48.8620965	2.3486554	bar	L'HyperBol		Mo-Sa 18:00-02:00; Su 18:00-00:30	yes				14	Rue des Prêcheurs
-node	5281885721	48.8706752	2.2852676	fast_food	Sushi Shop Poincaré	sushi		yes					
+node	5281885721	48.8706752	2.2852676	fast_food	Sushi Shop Poincaré	sushi	Mo-Sa 11:00-23:00; Su 12:00-23:00	yes					
 node	5282498755	48.8495124	2.2911593	restaurant	Il Tronchetto	italian_pizza						22	Rue de Lourmel
 node	5285516321	48.8457530	2.3421664	bar	Le Crocodile		Mo-Sa 18:00-02:00	no	6	Rue Royer-Collard	Paris		
 node	5285989905	48.8898959	2.3202814	restaurant	Bouillon des Vignes	french	"Mo-Fr 11:30-15:00,17:45-22:30; Sa 11:30-22:30; Su 11:30-16:00"						
@@ -10169,7 +10163,7 @@ node	5312664030	48.8268180	2.2644191	restaurant	Boun	asian	Mo-Fr 11:30-14:30			R
 node	5313756621	48.8810212	2.3375402	restaurant	Bistrot du 9ème			yes					
 node	5314517461	48.8714015	2.3633555	restaurant	Soré	african							
 node	5314517463	48.8717125	2.3636619	cafe	Buddy buddy nut café	coffee_shop	Mo-Fr 08:00-19:00; Sa-Su 08:30-19:00					15	Rue de Marseille
-node	5314517468	48.8697727	2.3692761	restaurant	Casa Amore	italian;pizza	"Tu-Su 19:00-23:00, Tu-Sa 12:00-14:30"	yes				4	Rue Bichat
+node	5314517468	48.8697727	2.3692761	restaurant	Casa Amore	italian;pizza	"Tu-Sa 12:00-14:30, 19:00-22:30"	yes				4	Rue Bichat
 node	5314517470	48.8699042	2.3691854	restaurant	L'Amalgame	french;couscous		no				8	Rue Bichat
 node	5317135443	48.8320985	2.2487210	pub	Pousse Café								
 node	5318229122	48.8703947	2.2849407	fast_food	Blend	burger	Mo-We 11:00-22:30; Th-Fr 11:00-23:00; Sa-Su 10:00-23:00	yes	91	Avenue Raymond Poincaré		91	Avenue Raymond Poincaré
@@ -10353,7 +10347,7 @@ node	5412190615	48.8956244	2.2955485	restaurant	Miam Miam	asian	"Mo-We,Fr,Sa 00:
 node	5412233621	48.8660468	2.3016871	restaurant	Cantina di Luca	italian		yes				12	Avenue George V
 node	5412946074	48.8687225	2.3533598	restaurant	Thai Kamkoun	thai							
 node	5412946075	48.8688094	2.3517416	bar	Culot!			no	26	Rue Sainte-Foy	Paris		
-node	5413811181	48.8645737	2.3691791	bar	Les Berthom Paris		Mo-We 17:00-24:00; Th-Sa 17:00-02:00; Su 17:00-24:00		35	Boulevard Voltaire	Paris		
+node	5413811181	48.8645737	2.3691791	bar	Les Berthom Paris		"Mo-We 17:00-24:00, Th,Fr 17:00-02:00, Sa 16:00-02:00, Su 16:00-24:00"		35	Boulevard Voltaire	Paris		
 node	5413811182	48.8418647	2.3628197	cafe	Au Soleil d'Austerlitz		Mo-Sa 06:00-02:00	yes	18	Boulevard de l'Hôpital			
 node	5417941785	48.8759011	2.3414237	restaurant	Noya				8	Rue de Châteaudun	Paris		
 node	5417941786	48.8747517	2.3538513	restaurant	Bomaye	african;burger	"Mo-Fr 12:00-15:00,19:00-23:00; We,Th 12:00-14:30,19:00-23:00; Sa,Su 12:00-16:00,19:00-23:00"					16	Rue de Paradis
@@ -10452,7 +10446,6 @@ node	5478948176	48.8432078	2.2933408	fast_food	Compose		"Mo-Fr 11:00-15:00,19:00
 node	5478948429	48.8407619	2.2953726	restaurant		korean;sushi			46	Rue de l'Abbé Groult	Paris		
 node	5479574453	48.8951374	2.4625252	restaurant	Kessari Inde	indian	"Mo-Sa 12:00-14:00,Mo-Su 18:30-22:00"	no	21	Boulevard de la République	Noisy-le-Sec		
 node	5480778446	48.8355396	2.3180191	bar	Papy Aux Fourneaux	french	"Mo-Su 12:00-14:00,19:30-22:00"		70	Rue de l'Ouest	Paris	70	Rue De L'ouest
-node	5480796873	48.8712680	2.3000605	restaurant	Jacopo	french						5 bis	Rue Vernet
 node	5482122003	48.9001488	2.3172194	restaurant	La Loraine								
 node	5482122005	48.9004122	2.3165308	restaurant	Oferdaous	steak_house	Mo-Su 11:30-23:00						
 node	5482185632	48.8598426	2.3460581	restaurant	We Cantine	asian;vietnamese	"Mo-Fr 12:00-15:00,19:00-23:00; Sa 12:00-23:00"	no	7	Rue des Déchargeurs	Paris		
@@ -10505,6 +10498,7 @@ node	5519379845	48.8891409	2.2312143	restaurant	Aux Délices de Puteaux	moroccan
 node	5520768302	48.8832323	2.2402788	restaurant	BBS		"Mo-Sa 11:30-15:00,18:30-23:00"		8	Rue Marius Jacotot			
 node	5523505540	48.8797173	2.2420401	restaurant	La Perle de l'Écailler	seafood			46	Rue Voltaire	Puteaux		
 node	5526356521	48.8691726	2.2900706	restaurant	Le Village Kleber	french						16	Rue Copernic
+node	5527792660	48.8825429	2.3466069	restaurant									
 node	5527805986	48.8824959	2.3466010	restaurant	Désir								
 node	5527808725	48.8824645	2.3465839	fast_food	Pizza								
 node	5528878606	48.8767291	2.3996795	cafe	Quickly	bubble_tea							
@@ -10540,6 +10534,7 @@ node	5563580545	48.8853723	2.2502207	restaurant	Maison Pizza	pizza	"Mo-Fr 11:30-
 node	5563580546	48.8854349	2.2504638	restaurant	P... comme Papilles		Mo-Fr 12:00-15:00						
 node	5564040958	48.8828177	2.3464609	restaurant	Indian Canteen								
 node	5564040959	48.8825520	2.3461092	restaurant	La Douzaine		"Tu-Sa 11:30-14:00, 18:00-22:30"						
+node	5564043801	48.8827866	2.3466490	restaurant									
 node	5564043803	48.8827795	2.3464072	fast_food	Pizza Time	pizza							
 node	5564044408	48.8828291	2.3466721	fast_food	Restaurant Pacha								
 node	5564044412	48.8820466	2.3467637	fast_food	Melt		Mo-Su 12:00-22:00						
@@ -10769,7 +10764,7 @@ node	5774840229	48.8792907	2.3190860	restaurant	La Table de Lucie	traditional;fr
 node	5774910156	48.8771365	2.3444669	restaurant	Pizza Hut	pizza	"Mo-Fr 11:30-14:30,18:00-23:00; Sa,Su,PH 11:30-23:00"						
 node	5774945357	48.8689479	2.3352867	restaurant	Mongoo			no	22	Rue Saint Augustin			
 node	5774945360	48.8688176	2.3348652	fast_food	Label Ferme	sandwich	Mo-Fr 11:30-14:30	no	29	Rue Saint Augustin			
-node	5774945361	48.8689563	2.3351064	restaurant	Dochilak	korean	"Mo-Fr 12:00-15:00, 18:00-20:00; Sa, Su 12:00-20:00"	no					
+node	5774945361	48.8689563	2.3351064	restaurant	Dochilak	korean	"Mo-Fr 12:00-15:00, 18:00-20:00; Sa, Su 12:00-20:00"	no		Rue Saint Augustin	Paris		
 node	5774945362	48.8692078	2.3355452	restaurant	Il Timo	asian		yes	15	Rue Monsigny			
 node	5774945364	48.8687966	2.3353198	fast_food	Bravo	pasta	Mo-Fr 11:30-14:30						
 node	5774945365	48.8688123	2.3355642	restaurant	Katsu Katsu	japanese	"Tu-Fr 12:00-15:00,19:00-22:30; Sa-Su 12:00-22:30"	no	25	Rue Saint Augustin			
@@ -10781,7 +10776,7 @@ node	5780945041	48.8467574	2.4204523	restaurant	La Banquette	crepe	"Mo-Sa 12:00-
 node	5784218953	48.8910585	2.3469153	restaurant	Pantobaguette		Tu-Su 12:00-19:00		16	Rue Eugène Süe			
 node	5784575441	48.8613049	2.3651512	cafe	Pontochoux Café	japanese;pastry	Tu-Fr 10:00-17:30; Sa 10:00-18:00; Su 10:00-17:30	yes	18	Rue du Pont aux Choux	Paris		
 node	5784575442	48.8612939	2.3652479	cafe	Oultma		"Mo,We-Su 08:30-18:30"	yes	18	Rue du Pont aux Choux	Paris		
-node	5785058305	48.8338105	2.3217611	restaurant	Brasserie du Château	french		terrace	11	Rue Didot			
+node	5785058305	48.8338105	2.3217611	restaurant	L'Azur	french		terrace	11	Rue Didot			
 node	5785060074	48.8352565	2.3217055	restaurant	L'Arganier								
 node	5785060076	48.8348426	2.3217098	restaurant	Daraton			no					
 node	5785060078	48.8343561	2.3221087	restaurant	Château Kefraya	lebanese	"Mo-Sa 11:30-15:30,18:30-24:00"	sidewalk					
@@ -11050,7 +11045,7 @@ node	5951209585	48.8713295	2.2834364	fast_food	Baci	italian	Th-Tu 11:00-19:30; W
 node	5951338833	48.8320651	2.3276216	cafe	Le Flash			sidewalk					
 node	5951822641	48.8654579	2.3468484	restaurant	Le Montorgueil	french		yes	55	Rue Montorgueil		55	Rue Montorgueil
 node	5951850743	48.8648613	2.3466963	bar	Cafe Boca			yes	41	Rue Montorgueil	Paris		
-node	5951928810	48.8675574	2.3437546	fast_food	Momo House	nepalese	"Mo-Sa 12:00-14:30, 18:00-22:30"	no	85	Rue Montmartre	Paris		
+node	5951928810	48.8675574	2.3437546	restaurant	Momo House	nepalese	"Mo-Sa 12:00-14:30, 18:00-22:30"	no	85	Rue Montmartre	Paris		
 node	5952303045	48.8538661	2.3802902	bar	Holy Holster Le Bar		Mo-Su 17:00-02:00		4	Rue Basfroi			
 node	5953373704	48.8207949	2.2504400	fast_food	Restauration Picard		Mo-Sa 08:30-20:30; Su 08:30-12:45						
 node	5954069370	48.8644361	2.3577998	restaurant	Les Chartrons	french		yes	2	Rue au Maire	Paris		
@@ -11061,7 +11056,7 @@ node	5955025741	48.8640043	2.3464266	restaurant	Al Boustan	lebanese		yes	21	Rue 
 node	5955036085	48.8637100	2.3465474	restaurant	Le Petit Premier	french	Mo-Su 08:00-02:00	yes	28	Rue Montorgueil	Paris		
 node	5955060116	48.8635917	2.3465187	restaurant	Victoria			yes	24	Rue Montorgueil	Paris		
 node	5955091082	48.8635473	2.3462950	ice_cream	Amorino		"Mo-Th 12:30-23:30; Fr,Sa 12:30-24:00; Su 12:30-21:30"	yes	9	Rue Montorgueil	Paris		
-node	5955100620	48.8634818	2.3464644	fast_food	Crêpes et Gaufres	crepe		yes	20	Rue Montorgueil	Paris		
+node	5955100620	48.8634818	2.3464644	fast_food	Crêperie 8	crepe		yes	20	Rue Montorgueil	Paris		
 node	5955294567	48.8634032	2.3464799	restaurant	L'Esplanade Saint-Eustache			yes				1	Rue de Turbigo
 node	5955313736	48.8637829	2.3457984	cafe	Le Saint-Eustache			yes	14	Rue Montmartre		14	Rue Montmartre
 node	5955313737	48.8638346	2.3457657	restaurant	Presto Fresco	italian;pizza		yes	14	Rue Montmartre		14	Rue Montmartre
@@ -11082,7 +11077,7 @@ node	5955631278	48.8662276	2.3510465	restaurant	Mamma Mia			yes	176	Rue Saint-De
 node	5955646302	48.8660370	2.3506923	fast_food	Impact	kebab		yes	185	Rue Saint-Denis			
 node	5956783787	48.8659412	2.3506232	restaurant	GoGrill			yes				183	Rue Saint-Denis
 node	5956786158	48.8658779	2.3508350	fast_food	Five Pizza	pizza		no	162	Rue Saint-Denis		162	Rue Saint-Denis
-node	5956790784	48.8658922	2.3505875	restaurant	Petit Bao Frits		12:00-22:30	no	183	Rue Saint-Denis		183	Rue Saint-Denis
+node	5956790784	48.8658922	2.3505875	restaurant	Petit Bao Frits	chinese;soup;pasta	12:00-22:30	no	183	Rue Saint-Denis		183	Rue Saint-Denis
 node	5956906085	48.8652539	2.3505398	fast_food	A-Ma	taiwanese			142	Rue Saint-Denis		142	Rue Saint-Denis
 node	5957006385	48.8644455	2.3497619	restaurant	Le Dénicheur			no	4	Rue Tiquetonne		4	Rue Tiquetonne
 node	5957049685	48.8646556	2.3488669	restaurant	La Maison du Bonheur	asian		yes	20	Rue Tiquetonne		20	Rue Tiquetonne
@@ -11398,7 +11393,7 @@ node	6188279205	48.8403548	2.3405417	fast_food	Ozumaki	sushi
 node	6188279206	48.8402306	2.3406681	fast_food	Asie Express	chinese							
 node	6188279208	48.8404186	2.3405903	fast_food	Sicilia in Gondola	italian	"Mo-Fr 11:30-14:30,16:30-19:30, Sa 11:00-19:00"						
 node	6188836410	48.8529525	2.2969028	restaurant	Le Presles	french							
-node	6189982885	48.8545591	2.3075491	restaurant	Koï	japanese	"Mo-Sa 11:30-14:45,18:00-22:45; Su 18:00-22:45"	no	34	Rue Chevert	Paris		
+node	6189982885	48.8545591	2.3075491	restaurant	Koï	japanese	"Mo-Sa 11:30-14:45,18:00-22:45; Su 18:00-22:45"	no					
 node	6192163786	48.8606209	2.3412917	cafe	Costadoro		07:30-20:00; Su 08:00-20:00	yes	91	Rue de Rivoli	Paris		
 node	6192292303	48.8607057	2.3409996	cafe	BO&MIE		Mo-Sa 07:30-20:00; Su 08:00-20:00	no	91	Rue de Rivoli	Paris	91	Rue de Rivoli
 node	6196588257	48.8715604	2.3540139	restaurant	Le Jardin de l'Inde					Passage Brady			
@@ -11527,7 +11522,6 @@ node	6301519585	48.8738074	2.3497791	restaurant	Vivant							43	Rue des Petites-
 node	6301532285	48.8710308	2.3765493	restaurant	New Hawaïenne	japanese	"Mo-Su 12:00-15:00, Tu-Su 18:00-22:30"	sidewalk	15	Rue Louis Bonnet			
 node	6302095807	48.8603083	2.3460165	cafe	TheAfter	ice_cream		yes	17	Rue des Halles			
 node	6308555295	48.8436789	2.2956386	cafe	Good News		Tu-Fr 08:30-18:00; Sa 09:00-18:00; Su 10:00-18:00					27 bis	Rue Mademoiselle
-node	6308575585	48.8594278	2.3018670	cafe	Le Cairn - Coffee shop & Naturopathie		Mo-Sa 08:00-18:00		3	Rue Dupont des Loges			
 node	6309608085	48.8835412	2.3264423	restaurant	Le Paradis du Fruit	french;international	"Mo-Fr,Su 11:30-24:00; Sa 11:30-02:00"		10	Boulevard des Batignolles			
 node	6309967885	48.8578316	2.3062278	cafe	Bleu Olive		Mo-Fr 08:30-18:00; Sa 10:00-18:00						
 node	6310652821	48.8873710	2.2851713	fast_food	King Marcel	burger							
@@ -11536,7 +11530,7 @@ node	6310653515	48.8873779	2.2850027	restaurant	La Pergola
 node	6310661360	48.8731523	2.3121877	restaurant	Le Boétie		Mo-Fr 08:30-14:30					61	Rue La Boétie
 node	6311001055	48.8512631	2.2774217	restaurant	Chez ma Poule		"Mo-Fr 12:00-14:30, 18:30-23:30; Sa 18:30-23:30"		7	Rue Gros	Paris	7	Rue Gros
 node	6311361685	48.8720656	2.2934734	fast_food	Exki	healthy;sandwich;salad;pie	Mo-Fr 07:30-17:00	no				8	Avenue Kléber
-node	6311407986	48.8650765	2.2902238	restaurant	New Jawad Longchamp	indian	"Mo-Su 12:00-14:30, 18:30-23:30"					30	Rue de Longchamp
+node	6311407986	48.8650765	2.2902238	restaurant	New Jawad	indian	"Mo-Su 12:00-14:30, 18:30-23:30"					30	Rue de Longchamp
 node	6312459906	48.8714646	2.3804748	restaurant	Chez Véro	italian;french	"""mardi au vendredi midi et soir"""	no	33	Rue Ramponeau	Paris		
 node	6312748385	48.8472230	2.3180111	restaurant	Pangus	burger							
 node	6312748485	48.8816005	2.2979993	restaurant	Le Potager de Charlotte		"Tu-Sa 12:00-14:15,18:45-22:30; Su 11:30-15:00; Mo 18:45-22:30"		21	Rue Rennequin	Paris	21	Rue Rennequin
@@ -11548,7 +11542,7 @@ node	6314494889	48.8806872	2.3499983	restaurant	Billili	french	"Tu-Sa 12:00-15:0
 node	6314664793	48.8362287	2.2897503	restaurant	O Douro		"Tu-Sa 12:00-15:00,19:00-22:30; Su 12:00-15:00"						
 node	6314664794	48.8369866	2.2896120	bar	XV Bar							205	Rue de la Croix Nivert
 node	6316646687	48.8667946	2.2976962	restaurant	Monak								
-node	6318937256	48.8601305	2.3094841	restaurant	Sorriso del sole	pizza			28	Rue Surcouf	Paris		
+node	6318937256	48.8601305	2.3094841	restaurant	Sorriso del sole	italian							
 node	6318942642	48.8610463	2.3093331	restaurant	La poule au pot	french					Paris		
 node	6321669285	48.8642595	2.3413328	restaurant	Le Louis	french	"Mo-Fr 08:00-14:30, Th-Sa 19:00-22:00, Sa,Su 11:00-16:00"	sidewalk				31	Rue Coquillière
 node	6324187199	48.8810010	2.4152437	bar	Melting Potes		"Mo-Sa 08:00-14:30, 17:00-22:30"		1	Rue du Tapis Vert			
@@ -12067,7 +12061,7 @@ node	6911375365	48.8471922	2.3433854	fast_food	American Corner	sandwich	Mo-Fr 09
 node	6911613335	48.8280495	2.3063639	fast_food	Compose & Eat								
 node	6911613338	48.8281029	2.3064778	restaurant	Nippon Shop	sushi							
 node	6911613341	48.8284572	2.3072210	cafe	Le Renoir								
-node	6911999785	48.8637713	2.2880627	cafe	Lulu's		Mo-Su 08:00-23:00	yes					
+node	6911999785	48.8637530	2.2880900	cafe	Lulu's		Mo-Su 08:00-23:00	yes					
 node	6912656549	48.8679179	2.3472885	restaurant	Tigermilk		"Mo-Th 12:00-14:30,19:15-22:30; Fr 12:00-14:30,18:45-23:00; Sa 12:00-15:00,18:45-23:00; Su 12:00-15:00,19:15-22:30"	no	77	Rue d'Aboukir			
 node	6912695772	48.8680223	2.3461069	bar	Les Grands Gamins		"Tu-Th 17:30-23:30, Fr 17:30-01:00, Sa 14:00-01:00, Su 14:00-22:00"	no	19	Rue de Cléry			
 node	6913179474	48.9006555	2.3167684	restaurant	Cantine Corner		"Mo-Th 11:00-24:00; Fr 11:00-13:00,14:00-24:00; Sa 00:00-01:00,11:00-24:00; Su 00:00-01:00,11:00-24:00"						
@@ -12222,7 +12216,7 @@ node	7036594628	48.8303247	2.3355218	restaurant	Le Vaudésir	french	Mo 07:30-15:
 node	7040483104	48.8294818	2.3229389	restaurant	Winner's Chicken	korean;chicken	"12:00-14:30,18:00-22:00"	no	29	Rue des Plantes			
 node	7040704085	48.8809107	2.3373298	bar	Luppolo Bar À Bière Paris		"Tu-Th 17:30-23:59; Fr-Sa 00:00-02:00, 17:30-23:59; Su 00:00-02:00"		31	Rue Victor Massé	Paris		
 node	7040924556	48.8699002	2.2276665	restaurant	Les Beaux Jours	asian	Mo-Sa 10:45-22:00						
-node	7040960526	48.8599360	2.3482374	restaurant	point B	burger	Mo-Th 11:30-23:00; Fr 14:00-24:00; Sa 11:30-24:00; Su 11:30-23:00	no	28	Rue Saint-Denis		26	Rue Saint-Denis
+node	7040960526	48.8599360	2.3482374	fast_food	Tasty Crousty	chicken		no	28	Rue Saint-Denis		26	Rue Saint-Denis
 node	7041605986	48.8723595	2.3251926	restaurant	La Maison des Nouilles	chinese	"Mo-Fr 11:30-22:30; Sa 11:30-15:00, 17:00-22:30"					8	Rue de Castellane
 node	7041737153	48.8643846	2.3362784	restaurant	Kodawari Ramen (Tsukiji)	japanese;ramen	Mo-Su 11:45-23:00	no	12	Rue de Richelieu			
 node	7041797696	48.8550439	2.3397193	fast_food	La Crêperie du Pont-Neuf	crepe							
@@ -12604,7 +12598,8 @@ node	7425679286	48.8467888	2.3783655	restaurant	Les Dîners de Pierre
 node	7426613510	48.8710438	2.3600945	cafe	Immersion		Mo-Fr 10:00-16:00; Sa-Su 09:00-16:00	yes	8	Rue Lucien Sampaix	Paris		
 node	7427187134	48.8518369	2.3364205	restaurant	À l'Italienne	italian	08:00-20:00						
 node	7427565043	48.8678761	2.3817044	fast_food	Kool Food	tunisian		yes	11	Boulevard de Belleville	Paris		
-node	7427565046	48.8668186	2.3825379	fast_food	CS Original								
+node	7427565046	48.8668168	2.3825456	fast_food	CS Original								
+node	7427565048	48.8667813	2.3824171	fast_food	Crousty One								
 node	7427565054	48.8676168	2.3759289	fast_food	Saigon 1977								
 node	7427565055	48.8674699	2.3759157	fast_food	Junk		Mo-Su 12:00-22:30	no					
 node	7428744089	48.8375066	2.3451268	fast_food	Espagne Royale	spanish	Mo-Sa 10:00-20:00	yes					
@@ -12743,7 +12738,7 @@ node	7612960283	48.8189024	2.4173805	restaurant	Sushi Kami	sushi		yes				32	Rue 
 node	7612977588	48.8186074	2.4181248	bar	L'Abreuvoir			yes				17	Rue de Paris
 node	7615324185	48.8570030	2.3811285	fast_food	Berliner - Voltaire	kebab	Mo-Sa 11:30-22:00		134	Boulevard Voltaire	Paris		
 node	7615324186	48.8765220	2.3690372	fast_food	DamDam	kebab						24	Rue de la Grange aux Belles
-node	7619075185	48.8535178	2.3388678	bar	The Mazet		"Mo-Th 00:00-02:00,17:00-23:59; Fr-Su 00:00-05:00,17:00-23:59"					61	Rue Saint-André Des Arts
+node	7619075185	48.8535178	2.3388678	bar	The Mazet		"Mo-Th 00:00-02:00,17:00-23:59; Fr-Su 00:00-05:00,17:00-23:59"					61	Rue Saint-André des Arts
 node	7619075686	48.8403948	2.3701641	bar	Café Oz Rooftop				34	Quai d'Austerlitz			
 node	7623289780	48.8660463	2.3574245	restaurant	Rusidda	italian	"Tu-Sa 12:00-15:00,17:00-21:30"		1	Rue Borda	Paris		
 node	7632124293	48.8949609	2.4252037	restaurant	Restaurant Grill Antep	turkish							
@@ -12878,7 +12873,6 @@ node	7772564158	48.8710718	2.3467375	cafe	Le Matin			yes	12	Boulevard Poissonni�
 node	7772564159	48.8710460	2.3469324	fast_food	Bollynan Grands Boulevards	indian	"Mo-We 11:30-15:00, 18:00-22:30; Th-Fr 11:30-15:00, 18:00-23:30; Sa 12:00-23:30; Su 12:00-22:30"	yes				10	Boulevard Poissonnière
 node	7772943855	48.8703219	2.3016942	bar	Nagham Café							18	Rue Quentin Bauchart
 node	7772943859	48.8704940	2.3019284	restaurant	Paillettes	french						20	Rue Quentin Bauchart
-node	7772943864	48.8712438	2.3000330	bar	Jacopo Le Bar Caché							5 bis	Rue Vernet
 node	7775205285	48.8740053	2.3279857	restaurant	printemps du goût							59	Rue de Caumartin
 node	7778236541	48.8617840	2.3515963	cafe	CoCo Fresh Tea & Juice	bubble_tea		no	147	Rue Saint-Martin			
 node	7778236552	48.8543373	2.3639792	fast_food	Oh Falafel du Liban	mediterranean	Mo-Su 10:30-00:00		60	Rue Saint-Antoine	Paris		
@@ -13249,7 +13243,7 @@ node	8235702621	48.8350557	2.3200706	restaurant	Pho 138	asian	"12:00-15:00,18:30
 node	8238115779	48.8894999	2.3141764	restaurant	O'Asie	asian	"Mo-Fr,Su 11:00-22:00"	no					
 node	8243533268	48.8597283	2.3476730	bar	The Labo Bar Club Paris		"Th-Fr 15:00-06:00; Tu-We, Sa-Su 15:00-03:00"	pedestrian_zone	37	Rue des Lombards	Paris		
 node	8243533270	48.8765437	2.3548671	fast_food	Traiteur Ly Heng	asian						11	Rue de Chabrol
-node	8243533289	48.8767758	2.3544290	restaurant	Le Falilou			no				14	Rue de Chabrol
+node	8243533289	48.8767758	2.3544290	restaurant	Le Falilou	african		no	14	Rue de Chabrol	Paris	14	Rue de Chabrol
 node	8246094450	48.8659274	2.3351935	restaurant	やすべえ	japanese	"Tu-Fr 12:00-14:30,19:00-21:45; Sa 12:00-14:30,19:00-21:30"	no				9	Rue Sainte-Anne
 node	8246094451	48.8660147	2.3354946	restaurant	Chikoja	korean	Mo-Su 11:30-23:30		14	Rue Sainte-Anne			
 node	8248050784	48.8361435	2.4056009	restaurant	Villa Romana	pizza;grill;pasta;french			271	Avenue Daumesnil	Paris		
@@ -13353,7 +13347,7 @@ node	8440760061	48.8830740	2.3309054	restaurant	Jeita	lebanese		no
 node	8440760062	48.8828159	2.3322345	restaurant	Aux bons copains			yes					
 node	8440760068	48.8831952	2.3304708	restaurant	Sa Grand-mère			yes					
 node	8441408186	48.8706060	2.3653489	restaurant	La Marine	french	Mo-Su 12:00-00:00	yes	55bis	Quai de Valmy	Paris	55 bis	Quai de Valmy
-node	8441608229	48.8733220	2.3705377	fast_food	Kali			parklet				221	Rue Saint-Maur
+node	8441608229	48.8733220	2.3705377	restaurant	Kali	greek	"Mo off; Tu-Th 12:00-14:30,19:00-22:00; Fr 12:00-14:30,19:00-22:30; Sa 11:30-15:00,19:00-22:30; Su 11:30-15:00,19:00-22:00"	parklet				221	Rue Saint-Maur
 node	8441608232	48.8728796	2.3708656	fast_food	Fleurs du Cambodge	sandwich						213	Rue Saint-Maur
 node	8441608239	48.8720487	2.3715891	restaurant	Kangen							201	Rue Saint-Maur
 node	8443085271	48.8150549	2.3039304	restaurant	Dubble restaurant healthy		Mo-Fr 08:00-15:00						
@@ -13518,7 +13512,7 @@ node	8730767917	48.8824268	2.3465755	fast_food	Black Pide
 node	8734428944	48.8967277	2.3084338	fast_food	Finka Bowl								
 node	8734428946	48.8963945	2.3084874	restaurant	La Barrière de Clichy	french							
 node	8734534571	48.8207824	2.3712914	cafe	T Kawa								
-node	8736174087	48.8467126	2.4513774	restaurant	Saga Sushi	sushi	"Mo-Sa 11:00-15:00,18:00-22:30; Su 18:00-22:30"	yes					
+node	8736174087	48.8467126	2.4513774	restaurant	Saga Sushi	sushi	"Mo-Sa 11:30-15:00,18:00-22:30; Su 18:00-22:30"	sidewalk					
 node	8737011505	48.8360018	2.3857530	restaurant	Orient Kfé	moroccan							
 node	8737011510	48.8531105	2.3746462	bar	Les trois maladroits		"Tu-Th 16:30-01:30, Mo 17:30-02:00, Fr,Sa 16:30-02:00, Su 15:30-02:00"	yes					
 node	8737018018	48.8357289	2.3858229	restaurant	Le Dijon Bercy International			yes				1	Rue De Bercy
@@ -13842,7 +13836,7 @@ node	9126498813	48.8936206	2.4247906	fast_food	Chicken	chicken
 node	9127637192	48.8393514	2.3459480	restaurant	Pizza Viva	pizza		no					
 node	9131797680	48.8941058	2.3515193	restaurant	La Piscine		"Sa-Th 07:00-23:00, Fr 08:00-02:00"	yes	33	Rue Boinod			
 node	9132780817	48.8790393	2.3476769	fast_food	Gang Nam	asian							
-node	9132781018	48.8787192	2.3459564	bar	Daqi Daia							37	Rue De Maubeuge
+node	9132781018	48.8787192	2.3459564	restaurant	Delices du Sahel								
 node	9132781020	48.8784761	2.3458015	restaurant	Sushi Boubou	sushi							
 node	9135932924	48.8934652	2.3593263	restaurant	Africa delices								
 node	9135932925	48.8927560	2.3594775	restaurant	La Paix		Mo-Su 11:30-24:00						
@@ -13875,7 +13869,7 @@ node	9177049217	48.8834482	2.3695272	restaurant	Trattoria		We 17:00-01:00; Th 17
 node	9178292609	48.8202495	2.4040721	restaurant		antilles							
 node	9178471504	48.8650894	2.3598474	restaurant	La Vittoria	italian;pizza		sidewalk					
 node	9178471505	48.8608286	2.3556439	cafe	Laïzé	coffee_shop;tea	Mo-Fr 09:30-18:00; Sa-Su 10:00-18:30	no	62	Rue du Temple			
-node	9178483330	48.8619212	2.3648388	restaurant	La cerise sur la pizza	pizza							
+node	9178483330	48.8619340	2.3647926	restaurant	La cerise sur la pizza	pizza							
 node	9178798917	48.8530353	2.3422008	restaurant	Muku	japanese	"Tu-Sa 12:00-14:00, 19:00-23:00"	no	8	Rue Suger			
 node	9183515117	48.8298021	2.3516404	restaurant	Bang Kok Thailand			yes					
 node	9191757172	48.8361369	2.3239309	restaurant	Koï	japanese	"Mo-Sa 12:00-15:00,19:00-23:00"						
@@ -14197,7 +14191,7 @@ node	9551727617	48.8819726	2.3076240	restaurant	Au Café du Musée				18	Rue Hen
 node	9553106119	48.8488193	2.3482230	cafe	Café Litteratum			yes					
 node	9553654805	48.8259512	2.3081956	restaurant	"Régie de quartier du 14ème, Cantine associative"	sandwich;burger;french	Mo-Fr 12:00-14:30	yes		Rue Prévost-Paradol	Paris		
 node	9553711202	48.8333386	2.2903946	cafe	Voie 15		"Mo-We,Fr 09:00-19:00; Th 09:00-23:00; Sa-Su 10:00-19:00"	yes	397 bis	Rue de Vaugirard	Paris		
-node	9554059817	48.8659427	2.2896317	fast_food	Birdy	burger	Mo-Fr 11:30-15:00; PH off	yes	69	Avenue Kléber			
+node	9554059817	48.8659368	2.2896477	fast_food	Birdy	burger	11:30-23:00	yes	69	Avenue Kléber			
 node	9556250317	48.8549205	2.3708051	bar	Black Sheep Society								
 node	9556250417	48.8546353	2.3709304	restaurant	Super Bao	asian	"Su-Th 12:00-15:00, 18:30-22:30; Fr 12:00-15:00, 18:30-23:00; Sa 12:00-16:00, 18:30-23:00"		16	Rue Daval			
 node	9556283218	48.8546810	2.3708672	cafe	Viahè Càphê	vietnamese		yes					
@@ -14245,7 +14239,7 @@ node	9563505598	48.8422034	2.3351287	fast_food	Maxini	sandwich	Mo-Fr 08:00-16:00
 node	9563505600	48.8421225	2.3352017	cafe	Coffee Club	burger;american	"Tu-Fr 08:00-22:00; Mo 08:00-17:00; Sa,Su 10:30-22:00"	yes					
 node	9563505601	48.8420523	2.3353991	restaurant	Ma Cachette	tapas	"Mo,We 09:00-23:00; Tu,Th,Fr 07:30-23:00; Sa 10:00-15:00,18:30-23:00"	yes	8	Rue des Chartreux	Paris		
 node	9569463217	48.8791555	2.3480500	fast_food	Açai & You		10:00-17:00	yes	78	Rue de Maubeuge			
-node	9569512617	48.8787423	2.3456865	restaurant	Prik Thaï	thai							
+node	9569512617	48.8787423	2.3456865	restaurant	Prik Thaï	thai	"Mo-Fr 11:00-15:00,17:30-22:00; Sa 11:00-15:30"						
 node	9569615478	48.8512951	2.3470764	bar	Aux Émotions		"Tu 17:00-24:00; We-Th 00:00-01:00, 17:00-24:00; Fr 00:00-02:00, 17:00-24:00; Sa 00:00-02:00, 16:00-24:00; Su 00:00-02:00"					1	Rue Dante
 node	9570610577	48.8801270	2.3434105	cafe	Popotes	teahouse			47	Rue Condorcet	Paris		
 node	9570758239	48.8249464	2.2720631	restaurant	La crêperie des frangines		"Tu-Sa 12:00-14:30,19:00-22:00"	yes					
@@ -14269,7 +14263,7 @@ node	9573451617	48.8655059	2.3466602	bar	Monsieur M		"Mo 17:30-23:59; Tu-Sa 00:0
 node	9573932342	48.8361252	2.4208855	restaurant	Betheavone	french			71	Rue Jeanne d'Arc	Saint-Mandé		
 node	9576044159	48.8851595	2.3243271	restaurant	Les Majorettes			yes				8	Rue Nollet
 node	9577531178	48.8829574	2.3466719	bar	Neuvième Sauvage		Mo-Su 07:00-02:00	yes	20	Rue Gérando	Paris	20	Rue Gérando
-node	9578129868	48.8413851	2.3387729	restaurant	Vita Nuova	italian	Mo-Thu 11:00-22:00 Fri - Sat 11:00 - 23:00	no	17	Rue du Val de Grâce	Paris		
+node	9578129868	48.8413851	2.3387729	restaurant	Vita Nuova	italian	"Mo-Th 11:00-22:00, Fr- Sa 11:00 - 23:00"	no	17	Rue du Val de Grâce	Paris		
 node	9579061617	48.8612818	2.3437425	cafe	Apycem			no				58	Rue Saint-Honoré
 node	9579069717	48.8615321	2.3409315	ice_cream	Les Glaciers du Louvre								
 node	9579610786	48.8423377	2.3383599	restaurant	Pizza Hut	pizza	Mo-Su 11:30-23:00	yes					
@@ -15307,7 +15301,8 @@ node	10179545283	48.8636637	2.3339096	cafe	Café de Paris			yes
 node	10180211102	48.8559069	2.3712977	pub	Le mal est fait								
 node	10181547550	48.8363267	2.2947476	fast_food	Le Délice de Vaugirard	asian	Mo-Sa 10:45-22:00						
 node	10181547562	48.8365025	2.2963788	fast_food	The Smoked Meat	steak_house	Sa-Th 11:30-23:00; Fr 18:30-23:00						
-node	10181547573	48.8363512	2.2943029	fast_food	Sushi Shop	sushi							
+node	10181547564	48.8365300	2.2963211	fast_food	Sweet Paradise								
+node	10181547573	48.8363512	2.2943029	fast_food	Sushi Shop	sushi	Mo-Sa 11:00-22:30; Su 12:00-22:30						
 node	10182217094	48.8282759	2.2812497	restaurant	Koji Restaurant Teppan Yaki	japanese	"Tu-Sa 12:00-14:00,19:30-22:00"		34b	Rue Ernest Renan			
 node	10186914905	48.8568960	2.3784401	restaurant	di Loretta	pizza	"Tu-Sa 11:30-14:30,18:30-22:00"						
 node	10187188718	48.8835444	2.3429670	restaurant	La Favorita	italian;pizza			39	Rue d'Orsel			
@@ -15456,7 +15451,7 @@ node	10313197026	48.8564728	2.3782077	restaurant	L’attache				52	Rue Basfroi	P
 node	10313197027	48.8563705	2.3783020	bar	Red Comedy Club				48	Rue Basfroi	Paris		
 node	10313197029	48.8566195	2.3780923	fast_food	Break & Go	pasta	"Mo-Fr 11:00-15:00,18:00-23:00; Sa 16:00-23:00; Su 17:00-23:00"	no	54	Rue Basfroi			
 node	10313847793	48.8859072	2.2580287	restaurant	La ferme de l'Aveyron	regional			186	Avenue Charles de Gaulle	Neuilly-sur-Seine		
-node	10314410358	48.8769293	2.3532159	fast_food	Back to Back	burger						26	Rue de Chabrol
+node	10314410358	48.8769340	2.3531900	fast_food	Back to Back	burger						26	Rue de Chabrol
 node	10314425574	48.8793566	2.3490645	restaurant	La Sajerie								
 node	10314645626	48.8544448	2.3629423	restaurant	Sushi Wasabi	sushi	Mo-Sa 10:30-21:00		79	Rue Saint-Antoine	Paris		
 node	10314743463	48.8829739	2.3182719	restaurant	Brutus	crepe	"Mo-Fr 12:00-14:30, 18:30-23:00; Sa 12:00-23:00; Su 12:00-16:00"	no	99	Rue des Dames	Paris		
@@ -15484,7 +15479,7 @@ node	10568416768	48.8641518	2.4449810	restaurant	Le Gramophone	turkish	"Mo-Sa 12
 node	10568465519	48.8681993	2.4414763	fast_food	Les 3B	burger	"Tu-Su 11:00-14:00,18:00-22:00"					83	Boulevard Henri Barbusse
 node	10571170901	48.8792568	2.3428587	bar	L'estaminet Roger								
 node	10571177714	48.8784676	2.3429008	restaurant	Alleudium								
-node	10572285479	48.8649013	2.2897401	restaurant	Mayfair Garden	indian	"Tu-Su 12:00-14:15,18:45-23:00"						
+node	10572285479	48.8649023	2.2897768	restaurant	Mayfair Garden	indian	"Tu-Su 12:00-14:15,18:45-23:00"						
 node	10572285481	48.8421092	2.3273254	restaurant	Place de Manille	filipino	"Mo-Th 12:00-22:00, Fr-Su 12:00-23:30; Mo-Fr 15:00-19:00 closed"						
 node	10572529169	48.8664953	2.3355440	restaurant	Menkicchi	ramen	11:30-22:15; Mo-Th 15:00-18:30 closed	no					
 node	10572642921	48.8901420	2.3487231	restaurant	Traiteur Xiang Rui	chinese	Mo-Sa 10:30-20:00	no	11	Rue Simart	Paris		
@@ -15509,7 +15504,7 @@ node	10602123497	48.8622779	2.3444803	fast_food	KFC	chicken	Mo-Th 09:00-23:45; F
 node	10603366997	48.8941068	2.3596919	fast_food	Chicken Street	chicken	Sa-Th 11:30-02:00;Fr 14:00-02:00	no					
 node	10603442120	48.8939497	2.3597036	restaurant	Yoshikawa	sushi	"Mo-Sa 11:30-15:00,18:30-23:00;Su 18:30-23:00"	no					
 node	10604080605	48.8753173	2.3383992	restaurant	Fimmina Pizzeria		Su-Fr 12:00-22:30		43	Rue Laffitte			
-node	10604130705	48.8651154	2.2892882	restaurant	Le Bistrot de Longchamp... À l'Heure de Lisbonne	portuguese	Mo-Fr 07:00-21:00		40	Rue de Longchamp			
+node	10604130705	48.8651325	2.2893108	restaurant	Le Bistrot de Longchamp	portuguese	Mo-Fr 07:00-21:00		40	Rue de Longchamp			
 node	10605901211	48.8641275	2.3602312	ice_cream	Glaces Moustache	crepe;tea;chocolate;coffee_shop;cake	Mo-Su 11:30-19:00	no				63	Rue de Bretagne
 node	10607144271	48.8607283	2.3455626	fast_food	Comptoir Bossa		Mo-Su 10:30-20:30						
 node	10608714605	48.8690637	2.3501160	bar	The Good Game		"Mo-Th 17:30-24:00, Fr 17:30-01:00, Sa 14:00-01:00, Su 14:00-23:00"	no	78	Rue de Cléry			
@@ -15571,7 +15566,7 @@ node	10678378903	48.8703138	2.3333138	cafe	Tiger Sugar	bubble_tea	Su-We 12:00-22
 node	10678978971	48.8505165	2.3890315	restaurant	Folie piment	chinese;asian;sichuan;noodle	"Mo-Sa 12:00-14:30,19:00-22:30; Su 19:00-22:30"	no	53	rue de Montreuil	Paris		
 node	10682562243	48.8714879	2.3349276	cafe	Wild & The Moon	coffee_shop;juice;smoothie	Mo-Sa 08:00-20:00; Su 09:00-20:00						
 node	10682577392	48.8738544	2.3354032	restaurant	Mamou								
-node	10685112318	48.8532884	2.3834234	restaurant	Le Pure Café	french	Mo-Fr 07:00-01:00; Sa 08:00-01:00; Su 09:00-17:00		14	Rue Jean Macé			
+node	10685112318	48.8532897	2.3834044	restaurant	Le Pure Café	french	Mo-Fr 08:00-00:00; Sa 08:30-00:00; Su 09:30-17:00						
 node	10687587203	48.8654624	2.3691215	restaurant	Kushikatsu Bon	japanese							
 node	10688205677	48.8813288	2.4208680	bar	La Pause Café								
 node	10688523489	48.8525891	2.3604745	cafe	Artesano			yes					
@@ -15667,7 +15662,6 @@ node	10767258079	48.8492914	2.3994408	fast_food	Le bon chinois	asian	Mo-Sa 10:00
 node	10767319931	48.8528879	2.3975837	cafe	Le 7_4			yes					
 node	10767319939	48.8519953	2.3982878	restaurant	Le bistrot de Charonne			yes					
 node	10767319941	48.8518559	2.3984125	restaurant	Lutèce café			yes					
-node	10767319943	48.8515656	2.3986170	cafe	Café Juliette			yes					
 node	10768566221	48.8392675	2.3829843	fast_food	Picto	sandwich	Mo-Fr 06:30-20:00; Sa 06:30-19:00; Su 11:00-20:00						
 node	10769142096	48.8560165	2.3722613	restaurant	Yuk Ga	korean	"Th-Tu 12:00-14:30, 19:00-22:30"		13	Rue Sedaine	Paris		
 node	10769142097	48.8557938	2.3720939	restaurant	Sushi Hiroshi	sushi	"12:00-14:30,19:00-22:30"	no	16	Rue Sedaine	Paris		
@@ -15726,10 +15720,10 @@ node	10805325045	48.8748704	2.3311309	fast_food	Wilton	burger
 node	10805325047	48.8755041	2.3311679	fast_food	Mian Fan								
 node	10805325053	48.8755907	2.3313658	restaurant	Sushi Mogador	sushi							
 node	10805325056	48.8756727	2.3311300	cafe	Momentea			yes					
-node	10805325060	48.8750974	2.3319279	bar	La Cafétéria							81	Rue De La Victoire
+node	10805325060	48.8750974	2.3319279	bar	La Cafétéria			sidewalk				81	Rue De La Victoire
 node	10805325061	48.8745007	2.3314446	fast_food	Mian Fan - Les petites cocottes	asian		yes					
 node	10805325065	48.8748571	2.3310909	fast_food	Wok Addict								
-node	10805325066	48.8750489	2.3317598	bar	Le Petit Carlat								
+node	10805325066	48.8750489	2.3317598	bar	Le Petit Carlat			sidewalk					
 node	10805325068	48.8746918	2.3310964	fast_food	Berliner		Mo-Su 11:30-22:30	no					
 node	10805325069	48.8745945	2.3304465	fast_food	Tian Fu								
 node	10805325070	48.8744712	2.3314365	cafe	Titine Bubble Tea	bubble_tea							
@@ -15803,7 +15797,6 @@ node	10858098262	48.8875115	2.3889568	fast_food	Taksim	kebab	Mo-Sa 11:00-00:00
 node	10858104228	48.8855565	2.3801551	fast_food	Chick'n Choc		Sa-Th 11:30-22:00; Fr 17:00-22:00						
 node	10858110513	48.8871992	2.3876963	restaurant	Hao Dong	asian							
 node	10858112401	48.8882551	2.3917496	fast_food	Music lunch	kebab;pizza	11:00-01:00	yes					
-node	10858119276	48.8881580	2.3913633	restaurant	Délices wok	asian	"PH,Mo-Su 12:00-15:30,19:00-22:30"	no					
 node	10858127824	48.8877650	2.3899244	restaurant	Santa Monica	italian							
 node	10858130335	48.8881971	2.3915678	restaurant	Mangez et Cassez-vous	burger	11:45-24:00						
 node	10858143961	48.8882764	2.3897310	restaurant	Pizza Hut	pizza	Mo-Su 11:30-23:00						
@@ -15849,7 +15842,7 @@ node	10875213933	48.8722483	2.3043667	cafe	Azur Café	mediterranean		no
 node	10875521055	48.8541815	2.3245827	cafe	Certified	coffee_shop	Mo-Fr 08:00-18:00; Sa-Su 09:00-18:00	yes	83P	Rue du Bac			
 node	10875577217	48.8541876	2.3240411	fast_food	Pastavino	italian	"Mo-Sa 09:30-19:30, Su 10:00-15:00"						
 node	10876238296	48.8736803	2.3423220	restaurant	Keopi	korean	Tu-Su 10:00-20:00		23	Passage Verdeau	Paris		
-node	10876461713	48.8720551	2.4515390	restaurant	Pizzeria Le Capri		"Tu-Sa 12:00-14:30, 19:00-22:00"		17	Rue Fernand Combette			
+node	10876461713	48.8720933	2.4515045	restaurant	Pizzeria Le Capri		"Tu-Sa 12:00-14:30, 19:00-22:00"		17	Rue Fernand Combette			
 node	10878078572	48.8263842	2.3610439	bar	Red poppy		"Tu-Sa 17:00-02:00, Su 16:00-24:00"		116	Rue de Tolbiac			
 node	10878114606	48.8578005	2.3580230	restaurant	The Beef	barbecue;steak_house	Mo-Fr 11:30-00:00; Sa-Su 11:30-01:45	yes	33	Rue des Rosiers			
 node	10879400705	48.8608600	2.3503324	bar	The Joke			no	37	Rue Quincampoix	Paris	37	Rue Quincampoix
@@ -15868,7 +15861,7 @@ node	10884721348	48.8756831	2.2866678	fast_food	Olive Et Balsamic
 node	10884721357	48.8757223	2.2867083	fast_food	Fresh Kitchen	burger;sandwich							
 node	10884721360	48.8754098	2.2867127	fast_food	L'épicerie fine								
 node	10887641900	48.8464559	2.3690873	restaurant	Clint		"Mo-Fr 08:00-17:00; Sa, Su 09:00-18:00"		18	Avenue Ledru-Rollin	Paris		
-node	10890546705	48.8769404	2.3531369	restaurant	Ika	curry;japanese	Mo-Sa 12:15-18:00					26	Rue de Chabrol
+node	10890546705	48.8769404	2.3531369	restaurant	Ika	curry;japanese	Mo-Sa 12:15-18:00		26	Rue de Chabrol	Paris	26	Rue de Chabrol
 node	10892032967	48.8415330	2.3303273	bar	Partages							116	Boulevard Du Montparnasse
 node	10897535199	48.8613702	2.3459584	ice_cream	Tropicool			yes	23	Rue Berger			
 node	10898486529	48.8709782	2.3117815	cafe	Le Rabelais			no	22	Rue Jean Mermoz	Paris		
@@ -16012,7 +16005,7 @@ node	11016416540	48.8192319	2.3045912	bar	Le Gabri'el
 node	11016686147	48.8534135	2.3416405	restaurant	Atelier d'André	french	12:00-22:30	yes					
 node	11016874899	48.8321541	2.3207310	restaurant	Les Passantes								
 node	11017994854	48.8191961	2.3893850	restaurant	O'Papillon							107	Rue Molière
-node	11017994855	48.8505483	2.3828110	restaurant	Cardamome	indian							
+node	11017994855	48.8505443	2.3827702	restaurant	Cardamome	indian							
 node	11018709821	48.8714818	2.3216875	restaurant	BOBO - Anjou	japanese	"Mo-Fr 12:00-15:00, 18:30-21:30; Sa 18:30-21:30; Su off"	no	29	Rue D’anjou	Paris		
 node	11018911461	48.8387393	2.3089387	restaurant	K Food	korean		no					
 node	11025470967	48.8741886	2.3554384	restaurant	Au Faubourg			yes				92	Rue du Faubourg Saint-Denis
@@ -16150,7 +16143,6 @@ node	11133024714	48.8874121	2.3925236	bar	Chez Prada
 node	11133024718	48.8876218	2.3924246	fast_food	Traiteur Yutun	asian							
 node	11133401510	48.8704400	2.3480230	fast_food	Momo House	nepalese;Tibetan	"Mo-Su 12:00-14:30, 18:00-22:00"	yes	46	Rue Poissonnière			
 node	11134662429	48.8842853	2.3125005	restaurant	Yora	peruvian	Mo-Sa 09:30-21:30; Su 11:00-20:00	no	71	Rue de Lévis			
-node	11134710061	48.8813506	2.3275862	restaurant	Le Vaisseau Vert	french							
 node	11136170968	48.8496234	2.3537869	fast_food	Dali	pizza	"Tu-Sa 12:00-14:30,19:00-22:30"						
 node	11136170972	48.8480904	2.3540033	cafe	Chef le Chat	bubble_tea							
 node	11137686269	48.8796992	2.3215755	cafe	L'atelier Rome			yes					
@@ -16286,8 +16278,7 @@ node	11232454320	48.8974747	2.3849691	fast_food	Saray Istanbul	kebab
 node	11232486868	48.8961441	2.3829000	restaurant	Atelier Rosa				27	Quai de la Gironde			
 node	11232556556	48.8965201	2.3726512	fast_food	BioBurger		"Mo-Su,PH 10:30-23:30"						
 node	11233037933	48.8741959	2.3505262	fast_food	Berry Club		Mo-Fr 09:30-19:00					45	Rue d'Hauteville
-node	11233043984	48.8768239	2.3528598	restaurant	Namdo	korean	"Mo-Fr 12:00-15:00,18:00-22:00; Sa 12:00-15:00"						
-node	11233060932	48.8766541	2.3539928	cafe	Bon thé divine !		Tu-Sa 10:30-19:00; Su 11:00-19:00; Mo off					23	Rue de Chabrol
+node	11233043984	48.8768239	2.3528598	restaurant	Namdo	korean	"Mo-Fr 12:00-15:00,18:00-22:00; Sa 12:00-15:00"		43	Rue de Chabrol	Paris		
 node	11234254037	48.9007190	2.3140480	restaurant	L'essentiel		Tu-Sa 10:00-24:00; Su 11:00-15:00; Mo off						
 node	11236918477	48.8472361	2.3475270	restaurant	La dédicace		"Mo-Fr 12:00-15:00,18:30-23:00; Sa 12:00-23:00"						
 node	11244235126	48.8646152	2.3538019	fast_food	Orto	sandwich;italian	Mo-Th 11:30-21:45; Fr-Sa 11:30-22:00; Su 11:30-15:30	no	75	Rue des Gravilliers			
@@ -16447,7 +16438,7 @@ node	11355855069	48.8834900	2.3317320	bar	La Calle Loca		"Mo 17:00-23:59; Tu-Sa 
 node	11356054669	48.8794943	2.3424466	bar	La Baze		"Tu-Th 18:00-23:59; Fr-Sa 00:00-02:00, 18:00-23:59; Su 00:00-02:00"					34	Rue De La Tour D'auvergne
 node	11356105069	48.8813930	2.3497050	restaurant	Au Beaujolais		"Mo 08:00-23:59; Tu-Sa 00:00-02:00, 08:00-23:59; Su 00:00-02:00, 12:00-23:00"	yes				167	Rue Du Faubourg Poissonnière
 node	11356875817	48.8991524	2.2893741	restaurant	Les Petites Canailles			yes					
-node	11356977923	48.8643517	2.3503071	cafe	The Frog & Rosbif		"Mo,Su 12:00-24:00; Tu-Th 12:00-01:00; Fr-Sa 12:00-02:00; Dec 24-25 off"	yes	116	Rue Saint-Denis			
+node	11356977923	48.8643517	2.3503071	pub	The Frog & Rosbif		"Mo,Su 12:00-24:00; Tu-Th 12:00-01:00; Fr-Sa 12:00-02:00; Dec 24-25 off"	yes	116	Rue Saint-Denis			
 node	11356977928	48.8644373	2.3502987	restaurant	Petit Bao	chinese;asian	"Mo-Su 12:00-15:00, 19:00-23:00"	yes	116	Rue Saint-Denis		116	Rue Saint-Denis
 node	11358215169	48.8739933	2.3146419	cafe	La Tribune	french	Mo-Fr 07:00-23:00	yes	6	Avenue Percier		6	Avenue Percier
 node	11359313957	48.8642141	2.3417384	bar	La coquille			no					
@@ -16497,7 +16488,6 @@ node	11370120147	48.8841126	2.3331590	restaurant	Vietnam Kitchen	vietnamese			4	
 node	11370120153	48.8844252	2.3309767	bar	Le Black Pearl				108	Boulevard de Clichy	Paris		
 node	11371110269	48.8842360	2.2944654	restaurant	Au Ti Resto	chinese	"Mo-Fr 12:00-14:30,19:00-22:00"		67	Rue Rennequin	Paris	67	Rue Rennequin
 node	11371111469	48.8895360	2.3224400	bar	Navarro Pub Bar A Jeux		"Mo 00:00-02:00; Tu 18:00-23:59; We-Su 00:00-02:00, 18:00-23:59"					1	Rue Du Docteur Heulin
-node	11371290869	48.8685662	2.3477973	bar	À L'angle			no				2	Rue Poissonnière
 node	11371299769	48.8699699	2.3307953	bar	Apero Square							24	Rue Daunou
 node	11371753569	48.8593547	2.4316379	restaurant	La Requinque			yes	63	Rue Parmentier			
 node	11372425046	48.8163804	2.3378722	fast_food	Wamy's			no	2	Rue Pierre Marcel	Gentilly		
@@ -16774,7 +16764,7 @@ node	11582508969	48.8577692	2.4343655	restaurant	Sher Khan	indian;sandwich	Mo-Sa
 node	11583855919	48.8511997	2.3694944	restaurant	La Marguerite								
 node	11583882528	48.8596664	2.3486027	bar	Duc des Lombards			no					
 node	11583891889	48.8604266	2.3456077	restaurant	Camping X								
-node	11583893654	48.8594234	2.3464985	restaurant	Khawachen			no					
+node	11583893654	48.8594234	2.3464985	restaurant	Khawachen	asian		no					
 node	11583916398	48.8596240	2.3482709	cafe	Miuko	bubble_tea	12:30-23:00	yes					
 node	11583919670	48.8598490	2.3481958	restaurant	Nouilles de Chongquing	asian		yes	24	Rue Saint-Denis	Paris		
 node	11584049641	48.8569379	2.3748596	cafe	Pom Pom Coffee				40	Rue Sedaine			
@@ -16896,14 +16886,14 @@ node	11674078569	48.8798226	2.3349828	restaurant	Benjamin Schmitt Restaurant	fre
 node	11674096769	48.8760041	2.3482325	restaurant	Gyraya	greek			71	Rue du Faubourg Poissonnière			
 node	11676687369	48.8520778	2.3993768	pub	Le Bouillon Belge	french	Mo-Sa 17:00-26:00; Su 17:00-24:00	yes				6	Rue Planchat
 node	11677120969	48.8508865	2.3801830	bar	The Jungle Bar		"Tu 17:00-23:59; We-Sa 00:00-02:00, 17:00-23:59; Su 00:00-02:00"					5	Rue De La Forge Royale
-node	11677126069	48.8653620	2.3662371	bar	Le Bazar		Th 22:30-23:59; Fr-Su 00:00-06:00					149	Rue Amelot
+node	11677126069	48.8653381	2.3662105	bar	Le Bazar		Th 22:30-23:59; Fr-Su 00:00-06:00					149	Rue Amelot
 node	11679124939	48.8525628	2.2990050	restaurant	Chez Gustave	french	Mo-Fr 07:30-21:00; Sa 11:00-19:00		61	Avenue de Suffren	Paris		
 node	11681017869	48.8584500	2.3778850	bar	Mood							81	Rue Sedaine
 node	11681018169	48.8150258	2.2785864	bar	Marceau By Sharies | Coworking & Événementiel		Mo-Su 08:00-23:59					21	Rue Larmeroux
 node	11681020069	48.8665250	2.3798609	bar	L'Éco-Créatif		We-Sa 10:00-02:00; Su 16:00-02:00			Rue Marguerite Moret		3	Rue Moret
 node	11681020071	48.8802030	2.3348330	bar	Le Subterfuge		"Tu 19:00-23:59; We 18:00-23:59; Th 19:00-23:59; Fr-Sa 00:00-02:00, 19:00-23:59; Su 00:00-02:00"					46	Rue Jean-Baptiste Pigalle
 node	11681022569	48.8745043	2.3543230	bar	Le Café Rouge		Mo 15:00-02:00; Tu-Fr 18:00-02:00; Sa 19:00-02:00; Su 15:00-02:00					7 bis	Rue de Paradis
-node	11681023569	48.8652291	2.3045312	bar	Restaurant Dos Almas		"Mo-Sa 12:00-14:30, 18:00-22:30; Su 12:00-15:00, 18:00-22:30"					35	Rue Jean Goujon
+node	11681023569	48.8652291	2.3045312	restaurant	Dos Almas		"Mo-Sa 12:00-14:30, 18:00-22:30; Su 12:00-15:00, 18:00-22:30"					35	Rue Jean Goujon
 node	11681027069	48.8706160	2.3077956	cafe	Moka Brunch & Coffee	pastry	08:00-19:00	yes	11	Rue du Colisée		11	Bis Rue Du Colisée
 node	11681029969	48.8166140	2.4041085	bar	Ivry Sauvage		"Tu 16:00-23:59; We-Sa 00:00-02:00, 16:00-23:59; Su 00:00-02:00, 08:00-17:00"					3	Rue Galilée
 node	11681065169	48.8830402	2.3185123	restaurant	La Maison		"Tu 18:00-23:59; We-Sa 00:00-02:00, 18:00-23:59; Su 00:00-02:00"	no				97	Rue Des Dames
@@ -17031,7 +17021,6 @@ node	11809543169	48.8213899	2.2549528	fast_food	Brooklyn Pizza	pizza	"Mo-Su 11:0
 node	11809642010	48.8673137	2.3587279	fast_food	Oakberry Açaí bowls	açaí			31	Rue Notre-Dame-de-Nazareth	Paris		
 node	11809701128	48.8466493	2.4347992	restaurant	Chez Yang	chinese	Mo-Sa 10:30-21:30; Su off	no					
 node	11810446332	48.8488179	2.2994938	restaurant	Homer Food Group								
-node	11811085783	48.8773998	2.3374009	restaurant	Boliaka	african;vietnamese	"Mo-Sa 11:30-15:00, 18:30-22:30"		50	Rue Saint-Georges			
 node	11813558169	48.8634424	2.3561928	cafe	Binici	asian;cake;coffee_shop	Mo-Sa 09:00-19:00; Su 13:00-19:00		18	Rue Chapon			
 node	11813852978	48.8571406	2.3980358	fast_food	Le 53	burger;pizza							
 node	11813857212	48.8567873	2.3954059	restaurant	Asia & Co	asian							
@@ -17043,12 +17032,12 @@ node	11816823286	48.8528875	2.3392324	restaurant	Brasserie des Prés	french	Mo-S
 node	11817329876	48.8557540	2.3170135	restaurant	L'Arpège		"Mo-Fr 12:00-14:30, 19:30-22:30"		84	Rue de Varenne	Paris		
 node	11818243475	48.8707796	2.3064378	cafe	Joe & The Juice	coffee_shop			60	Avenue des Champs-Élysées	Paris		
 node	11818244407	48.8691209	2.2837222	cafe	Joe & The Juice	coffee_shop	Mo-Fr 07:30-21:00; Sa 08:00-21:00; Su 09:00-21:00		92	Avenue Victor Hugo			
-node	11818250514	48.8737197	2.3316527	cafe	Joe & The Juice	coffee_shop	Mo-Sa 10:00-20:15; Su 11:00-19:00		40	Boulevard Haussmann	Paris		
+node	11818250514	48.8737197	2.3316527	cafe	Joe & The Juice	coffee_shop	Mo-Sa 10:00-20:15; Su 11:00-19:00	no	40	Boulevard Haussmann	Paris		
 node	11818250571	48.8675620	2.2908697	cafe	Joe & The Juice	coffee_shop	Mo-Sa 08:00-21:00; Su 09:00-21:00	yes	53	Avenue Kléber	Paris		
 node	11826840763	48.8818600	2.3225932	restaurant	A l'affiche								
 node	11826872911	48.8811144	2.3240140	restaurant									
 node	11826891370	48.8809703	2.3242463	restaurant		pizza							
-node	11827346318	48.8655865	2.2893506	fast_food	Ya Mir		10:00-24:00						
+node	11827346318	48.8655637	2.2894392	fast_food	Ya Mir		10:00-24:00						
 node	11828477202	48.8839325	2.2642398	fast_food	Poké bar								
 node	11828488342	48.8846895	2.2619260	bar	La Grange			yes					
 node	11828489852	48.8841835	2.2634760	restaurant	Le Mandarin de Neuilly	chinese		yes					
@@ -17175,7 +17164,6 @@ node	11950573756	48.8492550	2.3223938	bar	La Barra		Mo-Sa 18:00-24:00
 node	11950573763	48.8491886	2.3222610	fast_food	Hando		"19:30-23:00, Mo-Fr 12:00-15:00, Sa-Su 12:30-17:00"						
 node	11951632477	48.8811645	2.2941895	restaurant	Clasico Argentino	argentinian			25	Rue Pierre Demours			
 node	11952360717	48.8970433	2.2291256	restaurant	Sushiwan			no					
-node	11953358769	48.8637699	2.2881503	bar	Café Lulu’s			yes				93	Avenue Kléber
 node	11953358869	48.8693394	2.3220282	bar	Mère Brazier							25	Rue Boissy D'Anglas
 node	11954500647	48.8472098	2.3185056	fast_food	Aux Pâtes Fraîches		"Mo-Fr 10:30-19:45, Sa 10:00-15:00"						
 node	11954525172	48.8478585	2.3231453	restaurant	Cherche Minuit		"Tu-Sa 12:00-14:30,19:00-22:30"						
@@ -17360,7 +17348,7 @@ node	12104345217	48.8721463	2.3463964	bar	Le Barlone		Mo-We 11:00-24:00; Th-Fr 1
 node	12104370428	48.8677908	2.2920591	restaurant	Chez Émile								
 node	12105378201	48.8815313	2.3375422	bar	Dirty Dick		Su-Th 19:00-02:00; Fr-Sa 19:00-03:00	no					
 node	12106486101	48.8154050	2.3603026	fast_food	Master Poulet	chicken	Mo-Su 11:00-04:00		12	Avenue de Fontainebleau			
-node	12108272993	48.8734170	2.3307634	ice_cream	Il Gelato del Marchese								
+node	12108272993	48.8734170	2.3307634	ice_cream	Il Gelato del Marchese			no					
 node	12108392913	48.8508086	2.3816020	fast_food	CUT Street food	steak_house			4	Rue Saint-Bernard	Paris		
 node	12112521145	48.8794230	2.3715636	restaurant	La Sociable (hors service)								
 node	12114302203	48.8259306	2.3648811	restaurant	Plat Royal	lebanese							
@@ -17542,7 +17530,7 @@ node	12289674165	48.8800576	2.3317323	bar	Teillebon			yes
 node	12289917268	48.8827691	2.3611360	restaurant	Chutney Bites							6	Rue Cail
 node	12289935102	48.8810850	2.3463663	restaurant	Cajun Factory	american	"Tu-Fr 19:00-23:00; Sa 12:00-14:00, 19:00-23:00"		69	Rue Marguerite de Rochechouart			
 node	12291862401	48.8675337	2.3244243	cafe	Noir	coffee_shop			8	Rue Saint-Florentin			
-node	12293772301	48.8569938	2.3008214	ice_cream	Glaces Moustache	chocolate;tea;crepe;coffee_shop	Mo 12:00-19:00; We-Th 12:00-19:00; Fr 12:00-19:30; Sa 12:00-21:00; Su 12:00-19:00					44	Avenue de la Bourdonnais
+node	12293772301	48.8569938	2.3008214	ice_cream	Glaces Moustache	chocolate;tea;crepe;coffee_shop	Mo 12:00-19:00; We-Th 12:00-19:00; Fr 12:00-19:30; Sa 12:00-20:30; Su 12:00-19:00; 2026 Dec 24 10:00-15:00; 2026 Dec 25 off; 2026 Dec 31 12:00-18:00; 2027 Jan 01 12:00-20:00					44	Avenue de la Bourdonnais
 node	12293786210	48.8912364	2.3384382	restaurant	L'Esquisse		"Tu-Fr 12:00-14:00,20:00-22:30; Sa 12:30-14:30,20:00-22:30"						
 node	12293808698	48.8898312	2.3339845	restaurant	Sens unique								
 node	12293817635	48.8903062	2.3355836	restaurant	Boyle								
@@ -17596,6 +17584,7 @@ node	12327600970	48.8568579	2.3962285	fast_food	Beijing house	chinese
 node	12327600971	48.8568543	2.3961440	restaurant	Restaurant Elite	kebab							
 node	12327600975	48.8567617	2.3951630	fast_food	Kascroute	kebab							
 node	12327678750	48.8525632	2.4037803	fast_food	Couscous								
+node	12328315700	48.8884136	2.3923863	restaurant	Avalon		Mo 08:30-18:30; Tu-Fr 08:30-23:30; Sa 10:00-23:30; Su 11:00-18:30		202	Avenue Jean Jaurès			
 node	12339923908	48.8371968	2.3384669	cafe	Royal Cochin								
 node	12343577702	48.8721377	2.3272664	restaurant	Come Prima	italian		no	33	Rue Godot-de-Mauroy			
 node	12344720159	48.8501593	2.4309347	restaurant	Jaffna	indian						23 B	Rue de Belfort
@@ -17619,7 +17608,7 @@ node	12367623275	48.8241352	2.3661479	fast_food	Malie traiteur
 node	12367623280	48.8239931	2.3662347	cafe	L'océan								
 node	12367623284	48.8238605	2.3660785	fast_food	Tammtam								
 node	12367685810	48.8459545	2.3541883	cafe	phin mi coffee & banh mi	coffee_shop	"Tu-Fr 08:00-17:30; Sa,Su 10:00-17:30"		3	Rue des Boulangers	Paris		
-node	12369381650	48.8648818	2.2908277	restaurant	L'étoile Longchamp								
+node	12369381650	48.8648818	2.2908277	restaurant	L'étoile Longchamp	moroccan							
 node	12372555601	48.8918230	2.3212170	restaurant	La Doyenne	african	Tu-Su 14:30-01:00		27	Rue Sauffroy	Paris		
 node	12374179495	48.8676067	2.3753520	fast_food	First Poulet	chicken		no					
 node	12374483365	48.8629326	2.3357554	bar	L'officine du Louvre		Su-We 09:00-00:00; Th-Sa 09:00-01:00			Place André Malraux	Paris		
@@ -17654,7 +17643,7 @@ node	12406778703	48.8726929	2.3233424	bar	Fratelli							23	Rue Pasquier
 node	12407109190	48.8248771	2.3607272	cafe	Fu Pâtisserie	dessert;coffee_shop;brunch	Tu-Fr 08:30-19:00; Sa-Su 09:30-19:00	no	101	Avenue de Choisy	Paris		
 node	12407731500	48.8714719	2.3543423	restaurant	Le Passage de Pondichery								
 node	12409254901	48.8831382	2.4366412	bar	Aux 3 Comptoirs	italian_pizza	"Tu-Fr 10:30-15:00, 17:00-23:30; Sa 10:30-23:30; Su 10:30-15:00, 17:00-23:00"		38	Avenue de Verdun			
-node	12412323502	48.8649787	2.2921531	restaurant	Ano-Thai	thai	Mo-Fr 11:00-15:00						
+node	12412323502	48.8649755	2.2922015	restaurant	Ano-Thai	thai	Mo-Fr 11:00-15:00						
 node	12419188216	48.8681137	2.3015218	restaurant	Il Ristorante - Niko Romito								
 node	12420320983	48.8552651	2.3255071	restaurant	Annette	french	07:00-22:30						
 node	12420565459	48.8801208	2.3433463	restaurant	Sankaku								
@@ -17776,7 +17765,7 @@ node	12605191166	48.8565634	2.4227740	cafe	Le Tournesol
 node	12605246569	48.8594841	2.4237327	fast_food	Avec Amour		"Mo-Th 11:00-15:00, 18:30-23:00; Fr 11:00-00:00; Sa, Su 11:00-23:00"						
 node	12605250696	48.8568199	2.4226818	restaurant	Chez Élise & Pierre		Tu-Sa 09:00-15:00; We-Sa 18:30-23:00		10	Place de la Fraternité	Bagnolet		
 node	12606394471	48.8686911	2.3295410	restaurant	Bakus				9	Rue des Capucines			
-node	12606435657	48.8696545	2.3300733	restaurant	Nanaumi	japanese	"Mo-Sa 12:00-14:30,19:00-22:30; Su off"						
+node	12606435657	48.8696810	2.3300961	restaurant	Nanaumi	japanese	"Mo-Sa 12:00-14:30,19:00-22:30; Su off"						
 node	12606853387	48.8701725	2.3744109	restaurant	Le café de l'usine				5	Impasse Piver			
 node	12607659279	48.8516892	2.4384865	restaurant	Sushi Château	japanese							
 node	12612566829	48.8577530	2.3018080	cafe	Constant		We-Su 08:30-18:00		3	Rue Augereau	Paris		
@@ -17852,7 +17841,7 @@ node	12682344285	48.8535675	2.4096795	restaurant	Kamar	moroccan
 node	12682434171	48.8556479	2.3575072	cafe	Petit Versailles du Marais	tea							
 node	12692064905	48.8793425	2.3999722	cafe	Zaïa Coffee	coffee_shop	Mo-Fr 08:30-16:30; Sa-Su 10:00-18:00						
 node	12692508138	48.8543947	2.3499405	cafe	La Dame de Paris		Mo-Su 09:00-20:00		9	Rue d'Arcole	Paris		
-node	12692931932	48.8944411	2.2928231	restaurant	Elya coffee				101	Rue Aristide Briand	Levallois-Perret		
+node	12692931932	48.8944411	2.2928231	cafe	Elya coffee	coffee_shop			101	Rue Aristide Briand	Levallois-Perret		
 node	12692950513	48.8943207	2.2925511	fast_food	Domino's	pizza							
 node	12694661647	48.8860834	2.3282983	restaurant	Ofir								
 node	12694694134	48.8879286	2.3255453	fast_food	La Fourche Crêpes								
@@ -18022,7 +18011,7 @@ node	12843728301	48.8516264	2.4242393	cafe	Baiman's	tea	Mo-Sa 07:30-20:00		71	Ru
 node	12843754401	48.8604102	2.3094010	restaurant	La Medita	lebanese			24	Rue Surcouf			
 node	12844783512	48.8572276	2.3538349	restaurant	Terraza mikuna		"Mo-Fr 19:00-02:00; Sa-Su 12:00-16:30, 19:00-02:00"					1	Rue des Archives
 node	12847338876	48.8503036	2.3949659	fast_food	Popyz	bagel			16	Avenue Philippe Auguste			
-node	12847338878	48.8499956	2.3946610	fast_food	Hotbox Pizza	pizza	Mo-Su 11:00+		9	Avenue Philippe Auguste			
+node	12847338878	48.8500141	2.3946421	fast_food	Hotbox Pizza	pizza	Mo-Su 11:00+		9	Avenue Philippe Auguste			
 node	12847338881	48.8505241	2.3943345	restaurant	Street Wok	thai;indian		yes	17	Avenue Philippe Auguste			
 node	12847338882	48.8496482	2.3948765	fast_food	Dorum Istanbul	kebab		no	3	Avenue Philippe Auguste			
 node	12847338885	48.8498579	2.3947432	restaurant	Noodles Nation	noodle			7	Avenue Philippe Auguste			
@@ -18079,10 +18068,9 @@ node	12888798102	48.8958912	2.2937794	restaurant	Chez Poupette	french	"Mo-Sa 11:
 node	12888799602	48.8952187	2.2950432	restaurant	Dream Sushi	japanese							
 node	12888799603	48.8947284	2.2959430	restaurant	Sakura	japanese							
 node	12889079201	48.8946193	2.2953333	fast_food	Frères Sushi	asian;japanese							
-node	12889140101	48.8967642	2.2913029	restaurant	Afrika	african							
+node	12889140101	48.8967642	2.2913029	restaurant	Afrika	african		yes					
 node	12889207101	48.8486793	2.2984257	cafe	The Coffee	coffee_shop	Mo-Su 08:00-19:00		138	Boulevard de Grenelle			
 node	12891385901	48.8966687	2.3991192	restaurant	INCHEON	korean	"Mo-Su 12:00-15:00, 19:00-23:00"		12	Rue Danton			
-node	12891719046	48.8677915	2.3554547	fast_food	Amen Épicerie Fine d’Albanie	sandwich;italian;mediterranean		no	65	Rue Notre-Dame-de-Nazareth			
 node	12891719058	48.8682709	2.3576245	restaurant	CM Nina	chinese			44	Rue Meslay			
 node	12891719062	48.8674192	2.3620947	restaurant	Marcela			yes	8	Rue Meslay			
 node	12891719063	48.8673598	2.3623643	restaurant	Le Jardin	chinese	"Mo-Fr 12:00-14:00,19:00-22:00; Sa-Su off"		4	Rue Meslay			
@@ -18150,7 +18138,7 @@ node	12954307601	48.8265310	2.3849497	bar	The Tree							13	Boulevard du Génér
 node	12954321201	48.8668365	2.3258739	bar	Bar Le Vendôme							8	Rue Cambon
 node	12956190601	48.8956415	2.3117335	bar	Le Palais							40	Avenue de la Porte de Clichy
 node	12956206170	48.8848075	2.3338890	restaurant	amélie crêperie								
-node	12956235142	48.8850477	2.3338199	fast_food	Sushi Shop	sushi							
+node	12956235142	48.8850477	2.3338199	fast_food	Sushi Shop	sushi	Mo-Fr 11:00-23:30; Sa 11:00-24:00; Su 12:00-23:30						
 node	12956240301	48.8701555	2.3393265	bar	Stock			no	88	Rue de Richelieu		88	Rue de Richelieu
 node	12956407901	48.8812872	2.3442100	bar	Harmony							61	Rue Rodier
 node	12958809795	48.8912549	2.3849607	bar	La Bougeotte		"Mo,Su off; Tu-Sa 17:00-24:00"		27	Quai de l'Oise			
@@ -18305,7 +18293,7 @@ node	13052402001	48.8997784	2.4100199	bar	Koza							122	Avenue du Général Lec
 node	13052414001	48.8925522	2.2329422	bar	Renaissance Paris La Défense ****							60	Cours Valmy
 node	13052652562	48.8885074	2.2506526	bar	Skyline Lounge & Bar		"Tu-Th 17:00-24:00; Fr,Sa 17:00-01:00"	yes					
 node	13058310594	48.8698376	2.3344997	cafe	Black Sweet	bubble_tea			29	Rue du Quatre Septembre			
-node	13058394201	48.8505452	2.3828435	restaurant	Bisous Crêperie	crepe	Fr-Sa 12:00-01:00; Su-Th 12:00-00:00						
+node	13058394201	48.8505341	2.3828622	fast_food	Bisous Crêperie	crepe	Fr-Sa 12:00-01:00; Su-Th 12:00-00:00		207	Rue du Faubourg Saint-Antoine	Paris		
 node	13058583005	48.8482277	2.3312759	cafe	Le Petit Lux		"Mo-Fr 08:30-19:00, Sa 09:00-18:00"						
 node	13058616103	48.8495783	2.3792689	restaurant	Towa				75	Rue Crozatier	Paris		
 node	13063284799	48.8166055	2.3949905	fast_food	L'Escale d'Ivry	kebab						42	Rue Lénine
@@ -18352,8 +18340,7 @@ node	13084598801	48.8774142	2.2947026	restaurant	Popotes	french			18	Avenue Mac-
 node	13086573501	48.8732843	2.3480067	restaurant	HITE	korean	Mo-Su 12:00-22:30					34 bis	Rue du Faubourg Poissonnière
 node	13086718974	48.8877273	2.3405401	cafe	Le Café Renoir à Montmartre		Mo-Su 11:00-18:00	yes	12	Rue Cortot	Paris		
 node	13087072836	48.8907371	2.2788755	restaurant	Bertha			yes					
-node	13089039345	48.8767961	2.3542235	fast_food	Toi & Moi Pizza	pizza						16	Rue de Chabrol
-node	13089039346	48.8767912	2.3542792	restaurant	Nouille 16	japanese						16	Rue de Chabrol
+node	13089039345	48.8767961	2.3542235	fast_food	Toi & Moi Pizza	pizza			16	Rue de Chabrol	Paris	16	Rue de Chabrol
 node	13092826806	48.8689599	2.3599678	cafe	Bakea	coffee_shop	We-Fr 09:30-18:00; Sa 10:00-18:30; Su 10:00-18:00	yes	3	Rue de Lancry			
 node	13093155201	48.8794083	2.3337792	restaurant	BRU Paris	fine_dining;french	"Mo-Tu 12:00-14:00; We-Fr 12:00-14:00, 19:00-22:00"		28	Rue Jean-Baptiste Pigalle			
 node	13093189902	48.8204074	2.3883607	cafe	Si t'as soif				113	Rue Molière			
@@ -18633,7 +18620,6 @@ node	13326324701	48.8698952	2.3305809	cafe	Cộng Cà Phê	vietnamese	Mo-Su 08:3
 node	13326860601	48.8868886	2.3380906	cafe	Chez Gaston Leroux		Mo-Su 09:00-20:00		106	Rue Lepic			
 node	13327712871	48.8261826	2.2785303	restaurant	Coté Sushi	sushi	"Mo-Th 11:00-14:30,18:00-22:30; Fr 11:00-14:30,18:00-23:00; Sa 11:00-23:00; Su 11:00-22:30"						
 node	13328019802	48.8516046	2.4182543	restaurant	Lolo	turkish	Mo-Fr 09:00-17:00		45	Rue Armand Carrel			
-node	13330122259	48.8880971	2.3912068	restaurant	Dagorno								
 node	13333581851	48.8291039	2.2628390	restaurant	La cantine d'Issy	pizza		no					
 node	13338650001	48.8485147	2.3782471	restaurant	Salvo Olio e Vino en Vrac	italian	"Tu 16:30-21:00; We 11:00-14:00, 16:30-21:00; Th-Fr 11:00-14:00, 16:30-20:30; Sa 10:00-22:30; Su 10:00-15:00"		10	Place d'Aligre			
 node	13339382017	48.8865558	2.3336580	restaurant	La Rughetta	italian	"Mo-Su 12:00-14:15, 19:00-23:00"						
@@ -18882,7 +18868,6 @@ node	13725048918	48.8607815	2.3321931	cafe	Café Des Lions			no
 node	13725566665	48.8615292	2.3345267	cafe	Caffé Concerto								
 node	13725731388	48.8178158	2.3985045	fast_food	Le Mazounia								
 node	13727168801	48.8370118	2.3592469	fast_food	Bil's Thai & Burger		Mo-Sa 11:30-00:00		88	Boulevard de l'Hôpital	Paris		
-node	13727963910	48.8803472	2.3538752	fast_food	Pokawa	poke		no					
 node	13729926965	48.8739775	2.3566194	fast_food	Saveur Ivoirienne	african							
 node	13729926966	48.8740564	2.3558872	fast_food	Lahore Sweets	burger							
 node	13732460804	48.8697941	2.3088802	cafe	Bacha Coffee	coffee_shop	Mo-Su 09:30-21:00	no					
@@ -19178,7 +19163,7 @@ node	14067932601	48.8649723	2.3590653	restaurant	Bouch Marais	french			10	Rue R�
 node	14068599978	48.8891976	2.3369080	cafe	Matcha Room	tea	"Tu-Fr 13:30-19:00; Sa,Su 10:30-13:00,14:00-19:00"	yes					
 node	14072777903	48.8704493	2.2992053	restaurant	Imperial Treasure								
 node	14073432370	48.8830759	2.2986353	fast_food	Mezzencore	lebanese;shawarma	Mo-Su 11:00-22:30						
-node	14075014902	48.8623722	2.3445013	fast_food	Flat my burger	burger	Mo-Sa 11:30-22:00; Su 12:30-21:30						
+node	14075014902	48.8623722	2.3445013	fast_food	Flat My Burger	burger	Mo-Sa 11:30-21:30; Su 12:30-21:30						
 node	14078438951	48.8796756	2.2983238	cafe	Vibes	coffee_shop			32bis	Rue Poncelet	Paris		
 node	14079390601	48.8736087	2.3224162	bar	Unplug				57	Rue d'Anjou			
 node	14085811225	48.8708967	2.4205821	restaurant	Les Petites Cantines Bagnolet				93	Rue Sadi Carnot	Bagnolet		
@@ -19228,7 +19213,7 @@ node	14112760069	48.8582680	2.3021599	cafe	Papou juice bar
 node	14112773120	48.8585400	2.3028219	restaurant	Lodé sushi	sushi	"Tu-Sa 12:00-14:15, 19:00-21:45"						
 node	14112775225	48.8592164	2.3054587	cafe	Joe & the juice	coffee_shop	Mo-Su 07:30-20:00						
 node	14112792509	48.8590012	2.3038682	restaurant	Sciamma	sandwich							
-node	14114388605	48.8569696	2.3014760	restaurant	Cucina eat								
+node	14114388605	48.8569696	2.3014760	restaurant	Cucina eat		Tu-Su 10:00-16:00						
 node	14115159061	48.8563136	2.3025237	restaurant	Immersion		"Mo-Th 09:00-16:00; Fr 09:00-18:00; Sa, Su 09:00-19:00"						
 node	14115403906	48.8316713	2.3349512	restaurant	La mamma	italian							
 node	14115404590	48.8515404	2.3978828	cafe									
@@ -19293,7 +19278,7 @@ node	14132966238	48.8679977	2.3211388	restaurant	François Félix
 node	14133001309	48.8742776	2.3187253	cafe	Goodnews	coffee_shop			6	Rue La Boétie	Paris		
 node	14133021453	48.8573821	2.3047790	fast_food		kebab;burger							
 node	14133331592	48.8574303	2.3182480	restaurant	Samsam	asian							
-node	14133519594	48.8568770	2.3015942	cafe	Fédération française de l'apéritif	sandwich							
+node	14133519594	48.8568770	2.3015942	cafe	Fédération française de l'apéritif	sandwich	"Mo, Su 11:00-21:30; We, Th, Sa 11:00-22:00; Fr 15:00-22:00"						
 node	14135724188	48.8432811	2.3805923	fast_food	Crrsp								
 node	14135724189	48.8433253	2.3805771	bar	Ssspritz								
 node	14136708813	48.8846073	2.3544989	fast_food	Restaurant Familial								
@@ -19397,7 +19382,7 @@ node	14231329501	48.8795652	2.3480956	restaurant	Délice de Condorcet	chinese			
 node	14232267796	48.8967442	2.2704635	cafe									
 node	14232297361	48.8736057	2.3547915	bar	Kaï Kaï bistrot								
 node	14238549670	48.8483967	2.4256125	cafe	Jolis Mômes | Café familial	coffee_shop			9	Rue des Laitières	Vincennes		
-node	14238584188	48.8561040	2.3700374	cafe	Kore								
+node	14238584188	48.8561005	2.3700112	cafe	Kore								
 node	14239134717	48.8159286	2.4599957	restaurant	Les Loustics	french	"Mo-Fr 12:00-14:00,18:00-24:00; Sa 17:00-24:00"	yes	135	Rue du Maréchal Leclerc	Saint-Maurice		
 node	14239776978	48.8155938	2.4603119	restaurant	Myoko	japanese;sushi	Mo-Th 11:30-22:00; Fr-Sa 11:30-23:00; Su 17:30-22:30	yes	262	Rue du Maréchal Leclerc	Saint-Maurice		
 node	14239776979	48.8154886	2.4605733	restaurant	Mezo Grill	kebab	Mo-Sa 11:30-22:00	yes	266	Rue du Maréchal Leclerc	Saint-Maurice		
@@ -19447,7 +19432,7 @@ node	14264496416	48.8892558	2.3043900	restaurant	La Rucola	italian
 node	14267761092	48.8427405	2.3280144	cafe	Parcelle Cafe				95	Boulevard du Montparnasse			
 node	14268465619	48.8747986	2.3955170	restaurant	Pho Hanoï	vietnamese	"We-Mo 12:00-14:30, 19:00-22:30"	no	83	Rue Pixérécourt			
 node	14271378556	48.8468348	2.3851542	restaurant	L'Aimant	french		no					
-node	14271414801	48.8650377	2.3663963	restaurant	Ke Chuan	chinese	"Mo-Sa 12:00-14:30, 18:30-23:00"		143	Rue Amelot			
+node	14271414801	48.8650369	2.3663556	restaurant	Ke Chuan	chinese	"Mo-Sa 12:00-14:30, 18:30-23:00"		143	Rue Amelot			
 node	14272148156	48.8176419	2.2836005	restaurant	Rollroll japanese food	japanese			3	Rue Larmeroux	Vanves		
 node	14273286301	48.8568479	2.3611752	cafe	La Mouette Rieuse	french							
 node	14273557952	48.9017774	2.3016127	cafe	Bakewell café	coffee_shop;brunch		yes	55	Rue de Neuilly	Clichy		
@@ -19457,8 +19442,8 @@ node	14276432929	48.8864390	2.3735091	restaurant	Réglisse		"Mo,Su off; Tu-Fr 18
 node	14276647771	48.8816790	2.2952735	restaurant	Belka Dimo	pizza			31	Rue Pierre Demours	Paris		
 node	14276647775	48.8817488	2.2954172	cafe	White Coffee				33	Rue Pierre Demours	Paris		
 node	14281475857	48.8419396	2.3957044	fast_food	Pic'Pause		Mo-Fr 11:30-20:00		43	Rue de la Gare de Reuilly			
-node	14283979127	48.8836610	2.2627485	fast_food	Crior								
-node	14283979129	48.8837600	2.2623973	fast_food	Viet Nam	vietnamese							
+node	14283979127	48.8836516	2.2627211	fast_food	Crior								
+node	14283979129	48.8837687	2.2623928	fast_food	Viet Nam	vietnamese							
 node	14287932861	48.8390133	2.3231567	restaurant	Celina	lebanese;syrian	11:00-24:00						
 node	14289739424	48.8842932	2.2973358	restaurant	Pizza Presto	pizza		yes	100	Avenue Niel	Paris		
 node	14289739429	48.8835261	2.2964176	cafe	Bakers			yes	87	Avenue Niel	Paris		
@@ -19522,7 +19507,7 @@ node	14337247307	48.8481578	2.4109726	cafe	Kabana
 node	14337247308	48.8482629	2.4109847	fast_food	Pizza Five								
 node	14339155292	48.8167627	2.3573073	restaurant	PAPATO		Mo-Fr 09:00-22:00	no				17	Rue Gerda Taro
 node	14340349402	48.8493561	2.2962510	restaurant	Thaï Pacific	thai							
-node	14340349406	48.8495604	2.2971009	fast_food	O'Tacos	french_tacos							
+node	14340349406	48.8495604	2.2971009	fast_food	O'Tacos	french_tacos	"Mo-We,Sa-Su 10:30-02:00; Th-Fr 10:30-03:00"						
 node	14340351141	48.8501214	2.2967835	restaurant	La Borie								
 node	14341715122	48.8783074	2.3000569	restaurant									
 node	14348655712	48.8786725	2.2598481	restaurant	Le Club-House			yes					
@@ -19569,7 +19554,7 @@ node	14403024849	48.8604509	2.3094447	restaurant	Tartaglia	italian
 node	14403024850	48.8602632	2.3094621	restaurant	Le gentil								
 node	14403024852	48.8603117	2.3094210	restaurant	Pause viet	vietnamese							
 node	14403025805	48.8600671	2.3094637	restaurant									
-node	14403025806	48.8600220	2.3095103	restaurant	Fui sushi	sushi							
+node	14403025806	48.8600220	2.3095103	restaurant	Fun sushi	sushi							
 node	14404295385	48.8700252	2.3464012	cafe	Home								
 node	14405903145	48.8701016	2.3351087	restaurant	Momidji	japanese							
 node	14407073801	48.8906220	2.2373993	restaurant	Hong Bao				15	Le Parvis			
@@ -19590,6 +19575,30 @@ node	14426545876	48.8707131	2.2970430	restaurant	Lux
 node	14426549801	48.8689525	2.2970631	restaurant	Sushi Bassano	sushi							
 node	14426622286	48.8691875	2.2970327	restaurant	Baguettes royales	chinese							
 node	14430331539	48.8478594	2.3773581	fast_food	Grill Antalya	turkish			4	Rue d'Aligre	Paris		
+node	14434163492	48.8717668	2.3138130	restaurant	83 Le Café								
+node	14436784354	48.8753410	2.3453618	restaurant	Caprice				41	Rue de Trévise	Paris		
+node	14442041677	48.8599807	2.3482591	restaurant	Wafu	japanese							
+node	14442732026	48.8712323	2.3001379	restaurant	Casanostra								
+node	14443414766	48.8652912	2.3047438	restaurant	Trente-trois								
+node	14444848001	48.8813670	2.3275933	restaurant	Saveurs de Hunan		"Tu-Su 12:00-14:30,18:30-22:30"		10	Rue de Parme			
+node	14447661701	48.8803837	2.4177908	restaurant	Poke'Up		Mo-Su 11:30-22:00		151	Rue de Paris			
+node	14452516601	48.8738353	2.3293103	restaurant	Bleu Coupole	french	Mo-Sa 12:00-14:30	no					
+node	14452516711	48.8735433	2.3323435	cafe	Café Coutume			no					
+node	14452688705	48.8625524	2.2935916	restaurant	Le New-York								
+node	14452884181	48.8817895	2.2922777	bar	Soprano Bar			no	38	Rue Bayen	Paris		
+node	14454081601	48.8853629	2.3345210	restaurant	Zamane 18	lebanese			46	Rue Véron			
+node	14454753991	48.8649923	2.2921030	cafe	Mouss'tache								
+node	14454844318	48.8627299	2.2880578	fast_food	Les gourmands du Trocadéro	crepe;sandwich							
+node	14454854833	48.8652118	2.2885092	cafe	Noir								
+node	14454868367	48.8648532	2.2913203	cafe	Forcciano								
+node	14454872610	48.8655349	2.2893646	restaurant	Street Napoli								
+node	14454872611	48.8656045	2.2894098	ice_cream	Amorino								
+node	14454886016	48.8653354	2.2892433	restaurant	Coté sushi	sushi							
+node	14455367302	48.8679956	2.3490912	cafe	Sip Coffee Shop Specialty Coffee		"Su, We-Fr 09:00-17:00; Sa 10:30-16:30"		44	Rue du Caire			
+node	14458014926	48.8880447	2.3910925	restaurant	Au Bœuf Couronné - Restaurant	french							
+node	14458102866	48.8587652	2.3312512	cafe	Café des muses								
+node	14458208901	48.8596415	2.3065603	fast_food	Sushi Shop	sushi							
+node	14458208902	48.8596062	2.3066320	fast_food	La charette à crêpes	crepe							
 way	43547377	48.8431052	2.3616230	cafe	Dodo manège			yes					
 way	46422318	48.8512627	2.2386817	fast_food	Le café du bois								
 way	48976803	48.8976169	2.3439977	restaurant	La Recyclerie	canteen	Mo-Th 08:00-24:00; Fr 08:00-02:00; Sa 12:00-02:00; Su 11:00-22:00		83	Boulevard Ornano	Paris		
@@ -19776,7 +19785,7 @@ way	333276708	48.8762278	2.3240424	ice_cream	Fred's			no
 way	333276941	48.8764251	2.3267410	cafe	Starbucks	coffee_shop	Mo-Sa 06:15-21:00; Su 07:00-20:30	no					
 way	333397191	48.8762353	2.3245058	fast_food	Cojean	salad;sandwich		no					
 way	333397323	48.8764157	2.3260243	cafe	Roberta Caffè								
-way	333415668	48.8760951	2.3254247	cafe	Joe & The Juice	coffee_shop		no					
+way	333415668	48.8760951	2.3254247	cafe	Joe & The Juice	coffee_shop	Mo-Su 07:00-21:00	no					
 way	333438259	48.8761068	2.3254248	restaurant	Restaurant Lazare			yes					
 way	333438260	48.8761054	2.3251096	ice_cream	Fred's		Mo-Fr 07:30-20:00; Sa 09:00-20:00; Su 10:00-19:00						
 way	333443269	48.8760075	2.3245422	fast_food	La Croissanterie	sandwich	Mo-Su 06:15-21:30						
@@ -19943,6 +19952,7 @@ way	724042001	48.8802879	2.3542985	cafe	Starbucks	coffee_shop	Mo-Su 06:30-20:00	
 way	724042005	48.8804729	2.3543450	fast_food	Pret A Manger	sandwich		no					
 way	724042044	48.8803513	2.3546270	fast_food	Dépôt Légal		"Mo-Th,Sa 06:00-21:00; Fr,Su 06:00-21:30"	no					
 way	726177996	48.8897338	2.2465993	restaurant	El Karim	moroccan							
+way	726768842	48.8803803	2.3538903	fast_food	Pokawa	poke		no					
 way	767338427	48.8842566	2.2455541	restaurant	The grill Istanbul								
 way	769118833	48.8831347	2.3896403	cafe	Le café solidaire								
 way	814716340	48.8962196	2.3953865	biergarten	Jardin 21		We-Sa 12:00-02:00;Su 12:00-22:00						
