@@ -1,4 +1,4 @@
-node	308223757	48.8188919	2.3237467	fast_food	Nagomi Ramen	japanese	"Mo-Sa 11:45-14:45, 18:45-22:15; Su 18:45-22:15"		3	Rue Théophile Gautier	Montrouge		
+node	308223757	48.8188919	2.3237467	fast_food	Nagomi Ramen	japanese	"Mo-Sa 11:45-14:45, 18:45-22:15; Su 18:15-22:15"		3	Rue Théophile Gautier	Montrouge		
 node	363597933	48.8181621	2.3297025	restaurant	Le Grand Mandarin de Montrouge	chinese							
 node	370791455	48.8189255	2.3245200	restaurant	Monterosso	italian	"Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"	no					
 node	370791986	48.8181334	2.3302614	restaurant	Chez Ama	cambodian	Mo-Fr 11:30-15:00; Mo-Sa 18:30-23:00				Montrouge	7	Rue Danton
@@ -11,7 +11,7 @@ node	679815868	48.8177997	2.3248824	restaurant	Le Mékong	cambodian	10:30-22:30	
 node	679818987	48.8195864	2.3234183	restaurant	Farouche		"Mo-Fr 12:00-14:00, 19:00-22:00"	no	36	Avenue Henri Ginoux	Montrouge		
 node	740160118	48.8170832	2.3217978	restaurant	Bouillon Montrouge	regional	Tu-Sa 12:00-14:30;Th-Sa 19:00-22:00	yes	65	Avenue Henri Ginoux	Montrouge		
 node	968466881	48.8184386	2.3244542	restaurant	New Delices	asian		no					
-node	968473787	48.8186764	2.3241013	restaurant	Le Menec	crepe	"Mo-Sa 11:30-15:00,18:30-22:30"	no	7	Rue Théophile Gautier	Montrouge		
+node	968473787	48.8186764	2.3241013	restaurant	La Crêperie	crepe		yes	7	Rue Théophile Gautier	Montrouge		
 node	968479371	48.8186532	2.3242461	restaurant	Ishikawa	japanese		no	5	Rue Théophile Gautier	Montrouge		
 node	1103223493	48.8141613	2.3222538	restaurant	Yum	asian	"Mo-Sa 12:00-15:00, 19:00-23:00"	parklet	40	Avenue Léon Gambetta	Montrouge		
 node	1512693745	48.8131800	2.3197973	restaurant	French Dodo	mauritian		yes					
@@ -24,7 +24,6 @@ node	1696343703	48.8153607	2.3178376	cafe	L'Entr'Acte		Mo-Sa 06:00-21:00	yes
 node	1704374874	48.8170494	2.3215311	cafe	Le Disque Bleu			yes					
 node	1768572992	48.8193695	2.3042381	pub	L'Oustalou							107	
 node	1768595695	48.8195932	2.3058005	restaurant	Yoshiba	asian							
-node	1768809239	48.8194949	2.3063618	fast_food	Le Special							152	
 node	1768812165	48.8196148	2.3059423	restaurant	Au Paris Brest								
 node	1779444212	48.8147353	2.3193309	restaurant	Comptoir du Marché		Mo-Sa 07:30-22:00; Su 08:00-15:00	yes					
 node	1794262385	48.8130340	2.3197042	restaurant	Zensushi	japanese	"Mo-Fr 11:30-14:45, Mo-Fr 18:30-22:30, Sa 18:30-22:30, Su 18:30-22:30"	yes				119	Avenue Henri Ginoux
@@ -32,7 +31,6 @@ node	1797945074	48.8183068	2.3303100	restaurant	Hokkaido 168		"Mo-Fr 11:30-15:00
 node	1797977729	48.8111635	2.3141593	restaurant	Linette	italian	"Mo-Th,Sa,Su 10:30-22:30;Fr 10:30-24:00"	no				2	Rue Georges Messier
 node	1913301372	48.8162211	2.3106452	restaurant	Le Rouge-Gorge	french	Mo-Th 12:00-00:00; Fr 12:00-01:00; Sa 17:00-01:00	yes			Montrouge	1	Rue Camille Pelletan
 node	1913304257	48.8160549	2.3100954	restaurant	Bomunsa	japanese	"Mo-Su 18:00-22:30, Mo-Sa 11:00-14:30"	yes					
-node	1913304531	48.8160684	2.3092971	restaurant	Asian Thaï	japanese;thai						103	Avenue Verdier
 node	1941841918	48.8165338	2.3097872	restaurant	Poulet Braisé	chicken	"Mo-Su 11:30-15:00, 18:00-23:00"		9	Rue Camille Pelletan	Montrouge		
 node	2017157354	48.8192937	2.3232019	restaurant	The Himalayan	indian	"Mo-Sa 12:00-14:30,19:00-23:00"	no	38	Avenue Henri Ginoux	Montrouge	40	Avenue Henri Ginoux
 node	2026672306	48.8182083	2.3192120	restaurant	Rubeo Monte	french		yes				1	Place de la Libération
@@ -40,7 +38,7 @@ node	2040281434	48.8175965	2.3243246	restaurant	Viet Quan	vietnamese	"Mo-Sa 11:3
 node	2042118258	48.8160096	2.3118391	restaurant	Simone		Su-Th 10:00-23:00; Fr-Sa 10:00-24:00		30		Montrouge	32	
 node	2052942063	48.8154800	2.3175362	restaurant	Chez Friloux 1933		Tu-Th 08:00-20:00; Fr 08:00-22:30; Sa 08:00-23:00	yes					
 node	2052942069	48.8160097	2.3179075	restaurant	Tripletta	pizza						82	Avenue de la République
-node	2052942071	48.8159526	2.3178715	restaurant	À Côté du 82...	italian;pizza;salad;pasta;burger;dessert	"Mon 11:30-14:30; Tu-Sa 11:30-14:30, 19:30-22:30"	yes	84	Avenue de la République	Montrouge	84	Avenue de la République
+node	2052942071	48.8159526	2.3178715	restaurant	À Côté du 82...	italian;pizza;salad;pasta;burger;dessert	"Mo 11:30-14:30; Tu-Sa 11:30-14:30,19:30-22:30"	yes	84	Avenue de la République	Montrouge	84	Avenue de la République
 node	2052942075	48.8151920	2.3173659	restaurant	Sea Bar	seafood	"Tu-Sa 12:00-14:00,19:00-22:00"	yes					
 node	2054691771	48.8204519	2.3209739	cafe	Fast & Fresh		"Tu-Sa 11:30-14:30,18:30-22:30"		23	Avenue de la République			
 node	2056337015	48.8171634	2.3218194	fast_food	Sandwicherie La Numidie	sandwich		no	63	Avenue Henri Ginoux	Montrouge		
@@ -65,7 +63,7 @@ node	2330595621	48.8156507	2.3205800	restaurant	Chez Papa	indian	Mo-Su 10:00-23:
 node	2357300095	48.8140341	2.3169781	fast_food	Gourmet de Montrouge	chinese		no				101	Avenue de la République
 node	2360880760	48.8137668	2.3168105	fast_food	La Trazella	italian		no					
 node	2364689548	48.8129242	2.3159777	cafe	Le Jean Bart								
-node	2364689550	48.8121131	2.3154960	restaurant	Aitana - Viande de Belleville		"Mo-Fr 11:00-14:30, 16:00-19:30; Mo-Su 10:00-14:00, 16:00-19:00"	yes					
+node	2364689550	48.8121131	2.3154960	fast_food	Shokudo	asian							
 node	2369268908	48.8124876	2.3160824	restaurant	Maruyama	japanese		no	125	Avenue de la République	Montrouge		
 node	2369275923	48.8134749	2.3163386	fast_food	Les 126	kebab							
 node	2377049503	48.8119197	2.3031781	restaurant	Bohjan	indian							
@@ -74,7 +72,7 @@ node	2440319245	48.8142081	2.3154964	restaurant	Le Saint-Laurent	french
 node	2464230638	48.8103540	2.3130289	restaurant	La Parenthèse	french							
 node	2472924839	48.8122984	2.3156093	bar	Les Marronniers Fleuris			no					
 node	2479295353	48.8161817	2.3128769	cafe	L'Annexe		Mo-Su 07:00-23:00					68	Avenue Verdier
-node	2482654363	48.8180339	2.3174064	restaurant	Ottimisto	italian		no		Avenue Jean Jaurès	Montrouge	16	Avenue Jean Jaurès
+node	2482654363	48.8180339	2.3174064	restaurant	Osteria Siciliana	sicilian;italian;pizza	"Mo-Fr 12:00-14:30,19:00-22:30"		16	Avenue Jean Jaurès	Montrouge		
 node	2483537871	48.8130054	2.3019463	restaurant	La Cava	italian							
 node	2483550824	48.8138430	2.3031666	restaurant	Le Tipaza	moroccan	Mo-Su						
 node	2483572702	48.8161589	2.3059614	bar	Le Weekend								
@@ -84,7 +82,7 @@ node	2485073991	48.8217083	2.3135975	restaurant	Sakura Sushi	japanese		no	41	Ave
 node	2485073995	48.8208213	2.3123157	restaurant	Le libanais de Montrouge	lebanese		no					
 node	2485084918	48.8195224	2.3125948	restaurant	Phô66		"Mo-Sa 11:45-14:30,19:00-22:30"	yes					
 node	2485105681	48.8146570	2.3032594	fast_food	O'grill								
-node	2524648592	48.8171930	2.3209348	restaurant	Le Riadh			no	7	Rue Sadi Carnot	Montrouge		
+node	2524648591	48.8171637	2.3210782	restaurant	Chez Camille	crepe		yes		Rue Sadi Carnot	Montrouge		
 node	2524666350	48.8197206	2.3110853	bar	Café de l'Europe		Mo-Fr 07:30-20:00; Sa 09:00-19:00	yes					
 node	2524671133	48.8193411	2.3103481	restaurant	Miyakito	japanese		yes					
 node	2524701134	48.8179983	2.3087080	fast_food	Domino's Pizza	pizza	"Mo-Th,Su 11:00-14:30,18:00-22:30; Fr,Sa 11:00-14:30,18:00-23:00"						
@@ -130,11 +128,11 @@ node	2788019943	48.8195235	2.3065190	restaurant	Kazoku	japanese
 node	2788019949	48.8195444	2.3066797	restaurant	Taste of Tibet	nepalese;indian;tibetan		no	154	Boulevard Gabriel Péri	Malakoff		
 node	2788062497	48.8174789	2.3073187	restaurant	L'atelier	portuguese		yes					
 node	2820541879	48.8184798	2.3087124	restaurant	Chez La'	vietnamese		no					
-node	2833543882	48.8191042	2.3033158	restaurant	Restaurant AWL	vietnamese							
+node	2833543882	48.8191042	2.3033158	restaurant	Pho Bonheur	vietnamese							
 node	2833557392	48.8177627	2.3028268	restaurant	Otoko Yama	japanese							
 node	2836540694	48.8205196	2.3114028	fast_food	La Bonne Graye	burger							
 node	2866845693	48.8191107	2.3006492	cafe	100 Stress								
-node	2866848751	48.8191098	2.3004159	fast_food	Royal Pizza	pizza							
+node	2866848751	48.8191098	2.3004159	fast_food	Kebab street 76	pizza;burger;kebab;french_tacos	Mo-Su 11:00-02:00						
 node	2866856021	48.8193036	2.2999469	restaurant	Okayama	japanese		no					
 node	2904699987	48.8169262	2.3207076	cafe	Huguette			no	50	Rue Louis Rolland	Montrouge		
 node	2906130405	48.8203499	2.3006124	bar	Au Petit Chez Soi								
@@ -147,7 +145,6 @@ node	2939342985	48.8197316	2.3066939	bar	Le Royal Malakoff
 node	2939342987	48.8201164	2.3084775	cafe	Pizza Caserta								
 node	2984480810	48.8212079	2.3118008	bar	Le Voltaire			no					
 node	3018102668	48.8227808	2.3077092	fast_food	The box burger	burger							
-node	3018279369	48.8220740	2.3065250	restaurant	Chez Martine	crepe							
 node	3018371234	48.8231685	2.3073744	bar	Le Gambetta								
 node	3023091397	48.8222611	2.3054756	restaurant	Ozaka	japanese							
 node	3023129937	48.8228834	2.3049442	bar	Le Fleuri		Sa 08:00-20:00; Su 08:00-15:00; Mo-Fr 06:30-20:00						
@@ -174,8 +171,8 @@ node	3270502275	48.8141311	2.2957478	restaurant	La Pizza	pizza
 node	3348582574	48.8131857	2.3161620	restaurant	La Maison des nouilles	chinese	"Mo-Sa 12:00-14:30,18:30-22:00"						
 node	3369049918	48.8108840	2.3150224	fast_food	151st street pizza	pizza						151	Avenue de la République
 node	3696979876	48.8141313	2.2953836	pub	Le Bistro			no					
-node	3730882807	48.8161488	2.2901507	restaurant	L'Auberge			yes					
-node	3824764679	48.8138137	2.2861012	restaurant	Sayori Sushi	japanese	"Mo-Sa 11:00-16:00, Mo-Su 18:00-22:30"						
+node	3730882807	48.8161488	2.2901507	restaurant	La Taverne			yes	15	Rue Hoche	Malakoff		
+node	3824764679	48.8138137	2.2861012	restaurant	Sayori Sushi	japanese	"Mo-Sa 11:00-16:00, Mo-Su 18:00-22:30"			Rue Jules Guesde			
 node	3900184012	48.8139866	2.2773440	restaurant	Maharaja								
 node	3901511587	48.8139784	2.2783666	pub	Tabac du Clos			yes					
 node	3936171319	48.8115570	2.2807878	restaurant	Maison de la Pizza	pizza	"Tu-Sa 11:30-14:30,18:00-22:00"						
@@ -184,7 +181,7 @@ node	4248716883	48.8163525	2.2895702	fast_food	92 Tacos	tacos			8	Rue Hoche	Mala
 node	4254904587	48.8228987	2.3031654	fast_food	Sucré & Salé	crepe	"Mo-Fr 11:30-22:30; Sa 15:00-22:30; Su,PH off"	no					
 node	4259289339	48.8232843	2.3090420	restaurant	La Parisienne								
 node	4405599969	48.8163049	2.3068199	fast_food	Original Grill Poulet	fast_food	"PH,Mo-Su 11:00-24:00"		122	Avenue Verdier	Montrouge		
-node	4554276739	48.8153535	2.3204584	cafe	Le Schmilblick	french	Mo off; Tu-Sa 10:00-23:00; Su 10:00-14:00	yes	94	Avenue Henri Ginoux	Montrouge		
+node	4554276739	48.8153535	2.3204584	cafe	Le Schmilblick	french	Mo off; Tu-Sa 10:00-23:00; Su 10:00-14:00	yes			Montrouge	94	Avenue Henri Ginoux
 node	4579120655	48.8137443	2.3171965	pub	Les Babines			no					
 node	5287844349	48.8181529	2.3221263	restaurant	À La Muse Bouche			no	20	Rue Gabriel Péri	Montrouge		
 node	5287866734	48.8187805	2.3236487	restaurant	707	burger;steak_house	Mo-Su 11:00-23:00	no	2	Rue Théophile Gautier	Montrouge		
@@ -192,7 +189,7 @@ node	5432292442	48.8157533	2.3206462	restaurant	L'Antidote		Mo-Fr 12:00-14:30;18
 node	5443518900	48.8161683	2.3211554	restaurant	Maison Ming			no					
 node	5727329021	48.8178334	2.3085666	restaurant	Pizza Hut	pizza	"Mo-Th 11:30-14:30,18:00-23:00; Fr-Su 11:30-23:00"						
 node	5739779107	48.8160075	2.3122189	restaurant	Clasico Argentino	argentinian	"Mo-Sa 12:00-15:00,18:00-23:00"		79	Avenue Verdier	Montrouge		
-node	5770223268	48.8160637	2.3095017	fast_food	Amore & Pasta	pasta	Mo-Fr 11:30-14:30						
+node	5770223268	48.8160637	2.3095017	restaurant	Home Run Burger								
 node	5799174333	48.8163343	2.3268245	restaurant	À Côté			no					
 node	5820060856	48.8144746	2.3202513	fast_food	Milano	pizza	"Mo-Th, Sa, Su 11:00-14:30, 18:00-23:00; Fr 18:00-23:00"						
 node	5895639649	48.8189172	2.3190816	fast_food	Kreme		Tu-Fr 07:30-20:00; Sa 08:30-19:00; Su 10:30-19:00	yes				8	Place Émile Cresp
@@ -202,6 +199,7 @@ node	5931832899	48.8139587	2.3200466	fast_food	O'112			no
 node	5968503844	48.8195316	2.3233712	restaurant	Kantina	mediterranean	Mo-Fr 09:30-15:00		36	Avenue Henri Ginoux	Montrouge	38	Avenue Henri Ginoux
 node	6126987685	48.8214653	2.3022437	bar	L'herbe rouge			yes	6	Place du 11 Novembre 1918	Malakoff		
 node	6203339886	48.8133597	2.3256561	bar	The Backstage		Th-Sa 17:30-24:00	yes			Montrouge		
+node	6241221636	48.8181344	2.3187173	fast_food	Bo Bun Viet	vietnamese							
 node	6270940187	48.8192816	2.3106044	restaurant	To & Cie	vietnamese	"Mo-Th 12:30-15:00; Fr 12:30-15:00, 18:00-22:00"	yes					
 node	6347747851	48.8151072	2.3173239	restaurant	Fromages et cetera		"Tu-We 12:00-14:00, Th-Sa 12:00-14:00,19:00-22:00"	no				94	Avenue de la République
 node	6348068921	48.8189946	2.3236646	fast_food	Big Fernand	burger	12:00-22:30	no	1	Rue Théophile Gautier	Montrouge	1	Rue Théophile Gautier
@@ -209,7 +207,7 @@ node	6354509208	48.8163113	2.2928344	bar	Le Canastel	french			123	Rue Paul Vaill
 node	6372446690	48.8158381	2.3273250	restaurant	Napoli Gang	italian		no				18	Boulevard du Général de Gaulle
 node	6447587269	48.8162090	2.3269222	restaurant	Ka Praow		Mo-Fr 11:30-15:00	no			Montrouge		
 node	6468444985	48.8199342	2.3104224	bar									
-node	6470577093	48.8206770	2.3121350	fast_food	O'Tacos	mexican			63	Avenue Pierre Brossolette	Montrouge		
+node	6470577093	48.8206770	2.3121350	fast_food	O'Tacos	mexican	Mo-Su 10:00-23:45		63	Avenue Pierre Brossolette	Montrouge		
 node	6594685095	48.8136668	2.3180254	restaurant	La Table de Maïna		"Tu, We 12:00-14:30; Th, Fr 12:00-14:30, 19:00-22:00; Sa 19:00-22:00"	no					
 node	6657729432	48.8172878	2.3270014	restaurant	Ajap	japanese	"Mo-Sa 11:30-15:00,18:00-23:00; Su 18:00-23:00"	yes	12	Rue Barbès	Montrouge	12	Rue Barbès
 node	6703982263	48.8197234	2.3115570	restaurant	Misato	japanese		no					
@@ -238,7 +236,6 @@ node	11374230712	48.8165269	2.3266552	fast_food	La Granola			no	10	Boulevard du 
 node	11374230713	48.8165057	2.3266619	fast_food	Gourmand'in			no	10	Boulevard du Général de Gaulle	Montrouge		
 node	11374230714	48.8163480	2.3062327	restaurant	Itouya	japanese	"Mo-Su 11:30-15:00,18:00-22:30"						
 node	11374230716	48.8134721	2.3197190	restaurant	Mei Wei	chinese		no	124	Avenue Henri Ginoux	Montrouge		
-node	11374230717	48.8146859	2.3219356	fast_food	Caputo Pizzeria	pizza	"Mo-Fr 11:00-14:30, 18:00-22:30; Sa, Su 18:00-23:00"	no					
 node	11374230718	48.8195858	2.3139279	fast_food	Pizza Roma	pizza	"Mo-Fr 11:00-14:30, 18:00-22:30; Sa, Su 18:00-23:00"						
 node	11374246843	48.8165057	2.3266619	fast_food	Gourmand'in			no	10	Boulevard du Général de Gaulle	Montrouge		
 node	11374475730	48.8172685	2.3216530	restaurant	La Numidie				66	Avenue Henri Ginoux	Montrouge		
@@ -248,13 +245,14 @@ node	11744931679	48.8160720	2.3089116	fast_food	Rock'nBowl		Mo-Fr 11:30-14:30	no
 node	11872158031	48.8205572	2.3114944	restaurant	Kim Yenk	asian							
 node	12028796969	48.8175001	2.3108094	bar	Les Jardiniers							9	Rue Paul Bert
 node	12090210358	48.8163565	2.3107732	restaurant	Mangia	italian							
-node	12246048174	48.8116458	2.3232039	bar	Babam				10	Avenue du Fort	Montrouge		
+node	12246048174	48.8116458	2.3232039	bar	Babam			yes	10	Avenue du Fort	Montrouge		
 node	12292438506	48.8127138	2.3161941	restaurant	L'Hibiscus				121	Avenue de la République	Montrouge		
 node	12297138225	48.8212914	2.3044358	restaurant	Miu Thai N'Jap	asian							
-node	12959592461	48.8099400	2.3172041	fast_food	Artisanal Burger	burger	"Mo-Sa 11:30-14:30,16:30-22:00"	yes	174	Avenue Henri Ginoux	Montrouge		
+node	12959592461	48.8099594	2.3173067	fast_food	Artisanal Burger	burger	"Mo-Sa 11:30-14:30,16:30-22:00"	yes	174	Avenue Henri Ginoux	Montrouge		
 node	13892208984	48.8189227	2.3175728	fast_food	Compose	salad	Mo-Fr 09:00-15:00						
+node	13905115993	48.8179228	2.3223643	restaurant	Nako								
 way	83794193	48.8201497	2.3015587	restaurant	La Tréso		Tu-Sa 10:00-23:00	yes	8	Avenue du Président Wilson			
 way	626844435	48.8158218	2.3205485	fast_food	Crêpes / gaufres	crepe	"Th,Su 08:00-13:00"	no					
 way	669075996	48.8165321	2.3139350	bar	Le kiosque		16:00-21:30						
-way	1322901083	48.8238627	2.3008595	fast_food	Cafétéria Malakoff								
+way	1322901083	48.8238627	2.3008595	fast_food	Cafétéria Malakoff		Mo-Fr 08:00-17:30						
 relation	9908382	48.8159361	2.3202134	cafe	Le bidule		"Th,Su 08:00-13:00"						
